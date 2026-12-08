@@ -1,8 +1,171 @@
 {
   "repos": [
     {
+      "created": "2026-12-08T10:11:49Z",
+      "installSize": 49698527,
+      "openIssues": 0,
+      "package": {
+        "author": "Typst Notes contributors",
+        "backends": [
+          "windows",
+          "linux",
+          "darwin",
+          "docker"
+        ],
+        "description": {
+          "default": "Write and typeset notes with Typst: a local Typst CLI when available, an offline WebAssembly fallback otherwise.",
+          "zh-CN": "在思源中用 Typst 书写与排版：桌面端优先使用本地 Typst CLI，未安装时回退离线 WebAssembly。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Typst Notes",
+          "zh-CN": "Typst 笔记"
+        },
+        "frontends": [
+          "desktop",
+          "desktop-window",
+          "browser-desktop"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "typst",
+          "pdf",
+          "typesetting",
+          "排版",
+          "笔记"
+        ],
+        "minAppVersion": "3.8.5",
+        "name": "siyuan-typst-notes",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README.zh-CN.md"
+        },
+        "url": "https://github.com/symmetriae/siyuan-typst-notes",
+        "version": "0.6.9"
+      },
+      "packageZipAssetId": 848980658,
+      "packageZipSha256": "6c562d7fec05901ae67e44cd20c8c23b5e9c4e5da45db59929342f8158957601",
+      "repoRef": "v0.6.9",
+      "size": 24939804,
+      "stars": 0,
+      "updated": "2026-12-08T10:11:49Z",
+      "url": "symmetriae/siyuan-typst-notes@6c562d7"
+    },
+    {
+      "created": "2026-10-24T06:07:15Z",
+      "installSize": 15930127,
+      "openIssues": 1,
+      "package": {
+        "author": "LongDarkroom",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "A standalone EPUB/PDF reader for SiYuan: shelf and progress, immersive typography, highlights and offline dictionaries, bilingual reading, TTS, and an AI reading assistant that cites passages and saves answers as notes — all stored locally.",
+          "zh-CN": "思源里的独立 EPUB/PDF 阅读器：书架与进度、沉浸排版、六色高亮与离线词典、腾讯机翻双语对照、四引擎朗读，还有一个能按页/章提问、引用回跳、存成思源笔记的 AI 阅读助手。批注、进度与设置全部本地存储。"
+        },
+        "displayName": {
+          "default": "RE Reader",
+          "zh-CN": "RE 阅读器"
+        },
+        "frontends": [
+          "desktop",
+          "browser-desktop",
+          "mobile",
+          "browser-mobile"
+        ],
+        "funding": {
+          "custom": [
+            "https://afdian.com/a/3435d"
+          ]
+        },
+        "icon": "icon.png",
+        "kernels": [
+          "all"
+        ],
+        "keywords": [
+          "reader",
+          "epub",
+          "pdf",
+          "mobi",
+          "azw3",
+          "dictionary",
+          "tts",
+          "bilingual",
+          "阅读器",
+          "电子书",
+          "词典",
+          "划词",
+          "双语",
+          "朗读",
+          "批注",
+          "AI 阅读助手"
+        ],
+        "minAppVersion": "3.7.0",
+        "name": "siyuan-plugin-reader",
+        "preview": "preview.jpg",
+        "readme": {
+          "default": "README.md"
+        },
+        "url": "https://github.com/LongDarkroom/siyuan-plugin-reader",
+        "version": "0.15.6"
+      },
+      "packageZipAssetId": 849702339,
+      "packageZipSha256": "7a94d41379c1d48eed35b39e570e13b0d86e9d9b17d03c17ce4022e845ef65e1",
+      "repoRef": "v0.15.6",
+      "size": 10467207,
+      "stars": 3,
+      "updated": "2026-12-08T09:22:22Z",
+      "url": "LongDarkroom/siyuan-plugin-reader@7a94d41"
+    },
+    {
+      "created": "2026-12-08T09:10:42Z",
+      "installSize": 631397,
+      "openIssues": 0,
+      "package": {
+        "author": "Brian",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "当前文档内的悬浮查找替换，支持正则、选区、历史和可撤销替换。"
+        },
+        "displayName": {
+          "default": "VS Code 风格查找替换"
+        },
+        "frontends": [
+          "desktop",
+          "browser-desktop"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "搜索",
+          "替换",
+          "VS Code",
+          "find",
+          "replace"
+        ],
+        "minAppVersion": "3.5.7",
+        "name": "siyuan-plugin-vscode-search",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md"
+        },
+        "url": "https://github.com/bilenth/siyuan-plugin-vscode-search",
+        "version": "1.0.0"
+      },
+      "packageZipAssetId": 849647796,
+      "packageZipSha256": "c9316d092707b667a5bfd897cd1eafe0e2ef57991a4482f9309a76edb80d0e0c",
+      "repoRef": "1.0.0",
+      "size": 353245,
+      "stars": 0,
+      "updated": "2026-12-08T09:10:42Z",
+      "url": "bilenth/siyuan-plugin-vscode-search@c9316d0"
+    },
+    {
       "created": "2026-12-07T10:24:46Z",
-      "installSize": 331335,
+      "installSize": 388562,
       "openIssues": 0,
       "package": {
         "author": "walkongrass",
@@ -13,8 +176,8 @@
           "docker"
         ],
         "description": {
-          "default": "A daily-note-native task board with four columns, a cross-day strip, descriptions, progress bars, priorities and drag-and-drop status changes.",
-          "zh-CN": "把各天日记里的原生任务汇总到四列看板，支持跨日任务条、任务描述、进度条、优先级与拖拽改状态。"
+          "default": "A daily-note-native task board with four columns, a cross-day strip, descriptions, progress bars, priorities, drag-and-drop status changes and monthly-note aggregation.",
+          "zh-CN": "把各天日记里的原生任务汇总到四列看板，支持跨日任务条、任务描述、进度条、优先级、拖拽改状态与月份笔记聚合。"
         },
         "disabledInPublish": true,
         "displayName": {
@@ -47,15 +210,1175 @@
           "zh-CN": "README.zh-CN.md"
         },
         "url": "https://github.com/walkongrass/daily-todo-kanban",
-        "version": "1.0.1"
+        "version": "1.2.1"
       },
-      "packageZipAssetId": 844966281,
-      "packageZipSha256": "50d9a5c0a2ce27d398722022a54de880cb8069a679da4002bd008f667f37acce",
-      "repoRef": "1.0.1",
-      "size": 183858,
+      "packageZipAssetId": 849611423,
+      "packageZipSha256": "191303ae170590efc0b7a5135f2cfff6f12d119054c466422dc9fa1c02fe26aa",
+      "repoRef": "1.2.1",
+      "size": 198098,
       "stars": 0,
-      "updated": "2026-12-07T10:24:46Z",
-      "url": "walkongrass/daily-todo-kanban@50d9a5c"
+      "updated": "2026-12-08T08:56:47Z",
+      "url": "walkongrass/daily-todo-kanban@191303a"
+    },
+    {
+      "created": "2026-12-07T13:49:05Z",
+      "installSize": 736121,
+      "openIssues": 0,
+      "package": {
+        "author": "zxbdzh",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Publish SiYuan documents as shareable pages and personal blog posts.",
+          "zh-CN": "将思源文档发布为可分享的网页和个人博客文章。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "SiYuan Publish",
+          "zh-CN": "思源发布站"
+        },
+        "frontends": [
+          "desktop",
+          "mobile",
+          "browser-desktop",
+          "browser-mobile"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "publish",
+          "blog",
+          "sharing",
+          "思源",
+          "发布",
+          "博客"
+        ],
+        "minAppVersion": "3.8.11",
+        "name": "siyuan-publish",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README_zh_CN.md"
+        },
+        "url": "https://github.com/zxbdzh/siyuan-publish",
+        "version": "0.1.5"
+      },
+      "packageZipAssetId": 849450541,
+      "packageZipSha256": "b2b8a614ad80782a32e886f02c689b1c37888484cef616e512490b95f33f700c",
+      "repoRef": "v0.1.5",
+      "size": 202640,
+      "stars": 0,
+      "updated": "2026-12-08T08:11:52Z",
+      "url": "zxbdzh/siyuan-publish@b2b8a61"
+    },
+    {
+      "created": "2026-12-07T10:22:55Z",
+      "installSize": 421873,
+      "openIssues": 0,
+      "package": {
+        "author": "xwndo",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "A traditional 3-pane folder &amp; note navigator for SiYuan Note.",
+          "zh_CN": "书页（Folio）：为思源笔记打造的传统三分栏目录与文档浏览插件（左侧双栏停靠面板 + 原生主编辑区）。"
+        },
+        "displayName": {
+          "default": "Folio",
+          "zh_CN": "书页"
+        },
+        "frontends": [
+          "all"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "folio",
+          "书页",
+          "navigator",
+          "folder",
+          "three-pane",
+          "三分栏",
+          "目录",
+          "导航"
+        ],
+        "minAppVersion": "3.0.0",
+        "name": "folio",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh_CN": "README_zh_CN.md"
+        },
+        "url": "https://github.com/xwndo/folio",
+        "version": "0.4.7"
+      },
+      "packageZipAssetId": 849071559,
+      "packageZipSha256": "c208f6f04561faf13437c52ec3c2e8836897943c1e0496e742d1f29afe383e44",
+      "repoRef": "v0.4.7",
+      "size": 226087,
+      "stars": 0,
+      "updated": "2026-12-08T06:21:18Z",
+      "url": "xwndo/folio@c208f6f"
+    },
+    {
+      "created": "2026-11-26T09:39:19Z",
+      "installSize": 1919120,
+      "openIssues": 0,
+      "package": {
+        "author": "xfzz",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "以思源文档为节点的任务依赖画布。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "TaskTree",
+          "zh-CN": "TaskTree 任务树"
+        },
+        "frontends": [
+          "desktop",
+          "browser-desktop",
+          "mobile",
+          "browser-mobile"
+        ],
+        "icon": "icon.png",
+        "minAppVersion": "3.8.11",
+        "name": "siyuan-tasktree",
+        "preview": "preview.jpg",
+        "readme": {
+          "default": "README.md"
+        },
+        "url": "https://github.com/xfzz7/siyuan-tasktree",
+        "version": "1.0.2"
+      },
+      "packageZipAssetId": 848993367,
+      "packageZipSha256": "18b6b5a4b0180c768ef5c128c504af19a55b7e3bba5f1dfcb2f64fcb77932821",
+      "repoRef": "v1.0.2",
+      "size": 623645,
+      "stars": 0,
+      "updated": "2026-12-08T05:56:44Z",
+      "url": "xfzz7/siyuan-tasktree@18b6b5a"
+    },
+    {
+      "created": "2026-12-03T09:10:04Z",
+      "installSize": 133096,
+      "openIssues": 0,
+      "package": {
+        "author": "XQH",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Double-click a document or tab to show its subtree. Navigate with a path bar and recent focus history.",
+          "zh-CN": "双击文档或页签，只看该文档及其子文档。支持顶部路径导航、最近聚焦记录和笔记本聚焦。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Doctree Focus Plus",
+          "zh-CN": "文档树聚焦增强"
+        },
+        "frontends": [
+          "desktop",
+          "desktop-window",
+          "browser-desktop"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "doctree",
+          "focus",
+          "breadcrumb",
+          "文档树",
+          "聚焦"
+        ],
+        "minAppVersion": "3.8.9",
+        "name": "xqh-doctree-focus",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README_zh_CN.md"
+        },
+        "url": "https://github.com/wzj042/xqh-doctree-focus",
+        "version": "0.1.2"
+      },
+      "packageZipAssetId": 848801589,
+      "packageZipSha256": "5d1125f0697b7f33e53c4f51df994bd6794dff314ffea7c090393e85ce45135b",
+      "repoRef": "v0.1.2",
+      "size": 82595,
+      "stars": 1,
+      "updated": "2026-12-08T04:53:03Z",
+      "url": "wzj042/xqh-doctree-focus@5d1125f"
+    },
+    {
+      "created": "2026-01-30T09:20:55Z",
+      "installSize": 2109622,
+      "openIssues": 3,
+      "package": {
+        "author": "Szerelem0617",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "【🔓Permanently open source and free】 One-click index insertion, supports batch data management in attribute view.",
+          "zh_CN": "【🔓永久开源免费】 一键插入目录；创建数据库；批量管理数据。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Index Plugin",
+          "zh_CN": "目录插件"
+        },
+        "frontends": [
+          "all"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "index",
+          "目录"
+        ],
+        "name": "siyuan-plugins-index",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh_CN": "README_zh_CN.md"
+        },
+        "url": "https://github.com/Szerelem0617/siyuan-plugins-index",
+        "version": "1.11.2"
+      },
+      "packageZipAssetId": 848427835,
+      "packageZipSha256": "f06b78e7d258666ed4460b26a966385c360f3575df748c99bfcf475ccfef58fa",
+      "repoRef": "v1.11.2",
+      "size": 812212,
+      "stars": 46,
+      "updated": "2026-12-08T02:48:23Z",
+      "url": "Szerelem0617/siyuan-plugins-index@f06b78e"
+    },
+    {
+      "created": "2025-11-26T14:43:52Z",
+      "installSize": 20013560,
+      "openIssues": 7,
+      "package": {
+        "author": "mm-o",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "专业电子书阅读器，支持 EPUB/PDF/MOBI/TXT/在线小说；PDF 支持高亮、墨迹、形状、表单、印章、签名、图片、截图、搜索、打印、导出和回链，并提供标注笔记、词典、翻译、主题与书架管理",
+          "en_US": "Professional eBook reader for EPUB/PDF/MOBI/TXT/online novels. PDFs support highlights, ink, shapes, forms, stamps, signatures, images, screenshots, search, printing, export, and backlinks, with annotation notes, dictionary, translation, themes, and bookshelf management."
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "SiReader",
+          "zh_CN": "思阅-思源 EPUB/PDF 阅读器"
+        },
+        "frontends": [
+          "all"
+        ],
+        "funding": {
+          "custom": [
+            "https://745201.xyz/pay.jpg"
+          ]
+        },
+        "icon": "icon.png",
+        "kernels": [
+          "all"
+        ],
+        "keywords": [
+          "阅读",
+          "reading",
+          "电子书",
+          "ebook",
+          "pdf",
+          "epub",
+          "mobi",
+          "txt",
+          "azw3",
+          "fb2",
+          "cbz",
+          "sireader",
+          "思阅",
+          "标注",
+          "annotation",
+          "笔记",
+          "note",
+          "书签",
+          "bookmark",
+          "词典",
+          "dictionary",
+          "书源",
+          "book source",
+          "在线小说",
+          "online novel",
+          "主题",
+          "theme"
+        ],
+        "minAppVersion": "3.6.5",
+        "name": "siyuan-sireader",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh_CN": "README_zh_CN.md"
+        },
+        "url": "https://github.com/mm-o/siyuan-sireader",
+        "version": "3.0.0"
+      },
+      "packageZipAssetId": 848175404,
+      "packageZipSha256": "10a3a86ef01dbcdb5701c8fb04f1ba3e239527222d68dc372465370bbe90995e",
+      "repoRef": "v3.0.0",
+      "size": 7722949,
+      "stars": 35,
+      "updated": "2026-12-08T01:23:56Z",
+      "url": "mm-o/siyuan-sireader@10a3a86"
+    },
+    {
+      "created": "2026-09-04T04:34:58Z",
+      "installSize": 3472511,
+      "openIssues": 0,
+      "package": {
+        "author": "xiaolv-suite",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "A local-first SiYuan navigation and work-context platform with a unified switcher, desktop snippet lab, sequential snippet stack, and floating-ball actions.",
+          "zh-CN": "本地优先的思源导航与工作上下文平台，集成极速切换器、桌面片段实验室、连续切片暂存栈和全局智能悬浮球。"
+        },
+        "displayName": {
+          "default": "Lv Speed Switch",
+          "zh-CN": "小驴雷切"
+        },
+        "frontends": [
+          "desktop",
+          "browser-desktop",
+          "desktop-window",
+          "mobile",
+          "browser-mobile"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "小驴",
+          "小驴雷切",
+          "xiaolv",
+          "lv",
+          "页签切换",
+          "tab switch",
+          "标签页",
+          "快捷入口",
+          "speed switch",
+          "lv speed switch",
+          "代码片段",
+          "snippet studio",
+          "悬浮球"
+        ],
+        "minAppVersion": "3.8.4",
+        "name": "siyuan-speed-switch",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "en-US": "README.en-US.md",
+          "en_US": "README.en-US.md"
+        },
+        "settingsWindow": true,
+        "url": "https://github.com/xiaolv-suite/siyuan-speed-switch",
+        "version": "2026.12.9"
+      },
+      "packageZipAssetId": 847757797,
+      "packageZipSha256": "8ae6f0f2e8b2a0933816b5d95e1b44a9bb93ebecebb7e0799336e2398b2de357",
+      "repoRef": "v2026.12.9",
+      "size": 1092450,
+      "stars": 0,
+      "updated": "2026-12-07T23:04:16Z",
+      "url": "xiaolv-suite/siyuan-speed-switch@8ae6f0f"
+    },
+    {
+      "created": "2026-10-10T01:34:23Z",
+      "installSize": 4123506,
+      "openIssues": 0,
+      "package": {
+        "author": "xiaolv-suite",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Save and recall common content (phrases, snippets, code, links, images, assets, block structures) anchored to real SiYuan blocks — with fill-in variables, snippet nesting, AI transforms, template packs, and faithful source references.",
+          "zh-CN": "基于思源文档和块的常用内容快速调用器：常用语、模板、代码、链接、图片、附件与块结构，条目锚定真实思源块。支持插入时变量填充、片段嵌套、AI 整理/变换/语义找、模板包分享，来源可回链、失效可见。"
+        },
+        "displayName": {
+          "default": "Lv Common",
+          "zh-CN": "小驴常用"
+        },
+        "frontends": [
+          "desktop",
+          "browser-desktop",
+          "desktop-window",
+          "mobile",
+          "browser-mobile"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "lv",
+          "小驴",
+          "常用语",
+          "common phrases",
+          "snippet",
+          "snippets",
+          "模板",
+          "template",
+          "templates",
+          "片段",
+          "快速插入",
+          "quick insert",
+          "小驴常用",
+          "xiaolv",
+          "xiaolv-common",
+          "变量",
+          "variables",
+          "文本扩展",
+          "text expander",
+          "AI",
+          "提示词",
+          "prompt",
+          "剪贴板",
+          "clipboard",
+          "模板包",
+          "template pack"
+        ],
+        "minAppVersion": "3.8.4",
+        "name": "xiaolv-common",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "en-US": "README.en-US.md",
+          "en_US": "README.en-US.md"
+        },
+        "settingsWindow": true,
+        "url": "https://github.com/xiaolv-suite/xiaolv-common",
+        "version": "2026.12.9"
+      },
+      "packageZipAssetId": 847756822,
+      "packageZipSha256": "d0ecfa8cdad8ea0ca9fed8a663de275fbfa04e89ccb4b7396e81edac533dcda6",
+      "repoRef": "v2026.12.9",
+      "size": 1432533,
+      "stars": 0,
+      "updated": "2026-12-07T23:03:57Z",
+      "url": "xiaolv-suite/xiaolv-common@d0ecfa8"
+    },
+    {
+      "created": "2026-10-10T14:18:12Z",
+      "installSize": 8688484,
+      "openIssues": 0,
+      "package": {
+        "author": "xiaolv-suite",
+        "backends": [
+          "windows",
+          "linux",
+          "darwin",
+          "ios",
+          "android",
+          "harmony",
+          "docker"
+        ],
+        "description": {
+          "default": "Local-first question bank and exam prep workspace in SiYuan: import &amp; manual authoring, independent active-recall practice, wrongbook remediation, timed mock exams, A4 paper printing, FSRS flashcards, and reviewable AI assistance.",
+          "zh-CN": "思源笔记本地题库与备考工作台：试题导入与录入、独立主动回忆刷题、错题靶向消灭、限时全真模考、A4 双栏印卷、FSRS 闪卡联动与可复核 AI 辅助——题目就是原生思源块。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Lv Exam",
+          "zh-CN": "小驴考试"
+        },
+        "frontends": [
+          "desktop",
+          "mobile",
+          "browser-desktop",
+          "browser-mobile",
+          "desktop-window"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "小驴",
+          "小驴考试",
+          "xiaolv",
+          "lv",
+          "exam",
+          "quiz",
+          "flashcard",
+          "spaced-repetition",
+          "wrongbook",
+          "题库",
+          "试卷",
+          "备考",
+          "刷题",
+          "背题",
+          "模考",
+          "错题本",
+          "闪卡",
+          "考试",
+          "AI"
+        ],
+        "minAppVersion": "3.8.4",
+        "name": "siyuan-exam",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "en-US": "README.en-US.md",
+          "en_US": "README.en-US.md"
+        },
+        "settingsWindow": true,
+        "url": "https://github.com/xiaolv-suite/siyuan-exam",
+        "version": "2026.12.9"
+      },
+      "packageZipAssetId": 847755711,
+      "packageZipSha256": "01fe38d699515958e7dd5288c6cb4845d3360cc331917e768d8488031e76a9d1",
+      "repoRef": "v2026.12.9",
+      "size": 3078208,
+      "stars": 1,
+      "updated": "2026-12-07T23:03:37Z",
+      "url": "xiaolv-suite/siyuan-exam@01fe38d"
+    },
+    {
+      "created": "2026-10-10T01:59:12Z",
+      "installSize": 5442414,
+      "openIssues": 0,
+      "package": {
+        "author": "xiaolv-suite",
+        "backends": [
+          "windows",
+          "linux",
+          "darwin",
+          "ios",
+          "android",
+          "harmony",
+          "docker"
+        ],
+        "description": {
+          "default": "A local-first, full-lifecycle flashcard learning platform for SiYuan: capture, understand, create, practice, review, apply, maintain and connect knowledge with AI and the native FSRS scheduler.",
+          "zh-CN": "思源的全域闪卡学习平台：以 AI 辅助知识捕获、理解、制卡、练习、复习、应用、维护和生态联动——正式调度由内核原生 FSRS 负责。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Lv Cards",
+          "zh-CN": "小驴闪卡"
+        },
+        "frontends": [
+          "desktop",
+          "mobile",
+          "browser-desktop",
+          "browser-mobile",
+          "desktop-window"
+        ],
+        "icon": "icon.png",
+        "kernels": [
+          "windows",
+          "linux",
+          "darwin",
+          "ios",
+          "android",
+          "harmony",
+          "docker"
+        ],
+        "keywords": [
+          "小驴",
+          "小驴闪卡",
+          "xiaolv",
+          "lv",
+          "flashcard",
+          "闪卡",
+          "FSRS",
+          "spaced repetition",
+          "间隔重复",
+          "Anki",
+          "AI",
+          "Agent",
+          "statistics",
+          "统计",
+          "记忆"
+        ],
+        "minAppVersion": "3.8.4",
+        "name": "siyuan-lv-cards",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.en.md",
+          "zh-CN": "README.md",
+          "zh_CN": "README.md"
+        },
+        "settingsWindow": true,
+        "url": "https://github.com/xiaolv-suite/siyuan-lv-cards",
+        "version": "2026.12.9"
+      },
+      "packageZipAssetId": 847754307,
+      "packageZipSha256": "1979026c4b685baa43f34d1e96ab43906cdcba8fb8c958c224312159e16718cc",
+      "repoRef": "v2026.12.9",
+      "size": 1938626,
+      "stars": 0,
+      "updated": "2026-12-07T23:03:14Z",
+      "url": "xiaolv-suite/siyuan-lv-cards@1979026"
+    },
+    {
+      "created": "2026-09-30T07:55:46Z",
+      "installSize": 5755544,
+      "openIssues": 0,
+      "package": {
+        "author": "xiaolv-suite",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Organize SiYuan clippings and imports into a document-attribute reading library with status triage and daily resurfacing. Optional AI enrichment is manual and requires a configured provider.",
+          "zh-CN": "小驴拾遗：把思源剪藏和导入文章整理为基于文档属性的读库，支持状态分拣和每日重浮；AI 富化可选且默认手动，需要配置模型。"
+        },
+        "displayName": {
+          "default": "Lv Glean",
+          "zh-CN": "小驴拾遗"
+        },
+        "frontends": [
+          "desktop",
+          "mobile",
+          "browser-desktop",
+          "browser-mobile",
+          "desktop-window"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "小驴",
+          "小驴拾遗",
+          "xiaolv",
+          "lv",
+          "剪藏",
+          "稍后读",
+          "阅读管理",
+          "收件箱",
+          "文章库",
+          "读库",
+          "收藏管理",
+          "网页剪藏",
+          "阅读队列",
+          "重浮",
+          "web clipper",
+          "read later",
+          "reading list",
+          "inbox"
+        ],
+        "minAppVersion": "3.8.4",
+        "name": "siyuan-glean",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "en-US": "README.en-US.md",
+          "en_US": "README.en-US.md"
+        },
+        "settingsWindow": true,
+        "url": "https://github.com/xiaolv-suite/siyuan-glean",
+        "version": "2026.12.9"
+      },
+      "packageZipAssetId": 847753147,
+      "packageZipSha256": "7410e6fd8d020514e3251af1d6d79ee52c6cc307711a898120ad5bc459132ef1",
+      "repoRef": "v2026.12.9",
+      "size": 1976860,
+      "stars": 0,
+      "updated": "2026-12-07T23:02:52Z",
+      "url": "xiaolv-suite/siyuan-glean@7410e6f"
+    },
+    {
+      "created": "2026-09-30T07:59:26Z",
+      "installSize": 6075372,
+      "openIssues": 0,
+      "package": {
+        "author": "xiaolv-suite",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Manage people and relationships in SiYuan: one person, one document, backed by a native database.",
+          "zh-CN": "在思源笔记里管理人脉与人际关系：一人一文档，数据库主干，关系图谱与生日提醒。"
+        },
+        "displayName": {
+          "default": "Lv Contacts",
+          "zh-CN": "小驴人脉"
+        },
+        "frontends": [
+          "desktop",
+          "mobile",
+          "browser-desktop",
+          "browser-mobile",
+          "desktop-window"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "小驴",
+          "小驴人脉",
+          "xiaolv",
+          "lv",
+          "人脉",
+          "联系人",
+          "人际关系",
+          "CRM",
+          "通讯录",
+          "生日提醒",
+          "关系图谱",
+          "contacts",
+          "people"
+        ],
+        "minAppVersion": "3.8.5",
+        "name": "siyuan-contacts",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "en-US": "README.en-US.md",
+          "en_US": "README.en-US.md"
+        },
+        "settingsWindow": true,
+        "url": "https://github.com/xiaolv-suite/siyuan-contacts",
+        "version": "2026.12.9"
+      },
+      "packageZipAssetId": 847752057,
+      "packageZipSha256": "6878eb8a49d965699ef053cf46e8642a354722b39ba5dfb27a633806f0c25930",
+      "repoRef": "v2026.12.9",
+      "size": 2069213,
+      "stars": 0,
+      "updated": "2026-12-07T23:02:30Z",
+      "url": "xiaolv-suite/siyuan-contacts@6878eb8"
+    },
+    {
+      "created": "2026-10-10T02:49:57Z",
+      "installSize": 4544366,
+      "openIssues": 1,
+      "package": {
+        "author": "xiaolv-suite",
+        "backends": [
+          "windows",
+          "linux",
+          "darwin",
+          "ios",
+          "android",
+          "harmony",
+          "docker"
+        ],
+        "description": {
+          "default": "Family &amp; life butler: members, assets, education, health, media, travel - local-first, database-powered, with a unified expiry reminder hub.",
+          "zh-CN": "家庭与生活管家：成员档案、资产管理、育儿上学、病历社保、影音书库、出行旅行。台账进数据库、效期进统一提醒中枢，一切按需开启。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Lv Home",
+          "zh-CN": "小驴管家"
+        },
+        "frontends": [
+          "desktop",
+          "mobile",
+          "browser-desktop",
+          "browser-mobile",
+          "desktop-window"
+        ],
+        "icon": "icon.png",
+        "kernels": [
+          "windows",
+          "linux",
+          "darwin",
+          "ios",
+          "android",
+          "harmony",
+          "docker"
+        ],
+        "keywords": [
+          "小驴",
+          "小驴管家",
+          "xiaolv",
+          "lv",
+          "family",
+          "家庭",
+          "管家",
+          "资产",
+          "提醒"
+        ],
+        "minAppVersion": "3.8.4",
+        "name": "siyuan-home",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "en": "README.en.md",
+          "en-US": "README.en.md",
+          "en_US": "README.en.md"
+        },
+        "settingsWindow": true,
+        "url": "https://github.com/xiaolv-suite/siyuan-home",
+        "version": "2026.12.9"
+      },
+      "packageZipAssetId": 847750612,
+      "packageZipSha256": "52f033a4cd090bea52bb8ed3a0602f0bcc06aa3a6fa6ff38d9817c4ce19d1c78",
+      "repoRef": "v2026.12.9",
+      "size": 1656448,
+      "stars": 0,
+      "updated": "2026-12-07T23:01:59Z",
+      "url": "xiaolv-suite/siyuan-home@52f033a"
+    },
+    {
+      "created": "2026-09-16T16:58:03Z",
+      "installSize": 5069978,
+      "openIssues": 0,
+      "package": {
+        "author": "xiaolv-suite",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "A flexible habit and check-in workspace for SiYuan.",
+          "zh-CN": "支持分组、模板、统计与扩展集成的思源打卡工作台。",
+          "zh_CN": "支持分组、模板、统计与扩展集成的思源打卡工作台。"
+        },
+        "displayName": {
+          "default": "Lv Check-in",
+          "zh-CN": "小驴打卡",
+          "zh_CN": "小驴打卡"
+        },
+        "frontends": [
+          "desktop",
+          "browser-desktop",
+          "desktop-window",
+          "mobile",
+          "browser-mobile"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "小驴",
+          "小驴打卡",
+          "xiaolv",
+          "lv",
+          "打卡",
+          "习惯",
+          "目标",
+          "check-in",
+          "habit"
+        ],
+        "minAppVersion": "3.8.4",
+        "name": "siyuan-checkin",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "en-US": "README_en.md",
+          "en_US": "README_en.md"
+        },
+        "settingsWindow": true,
+        "url": "https://github.com/xiaolv-suite/siyuan-checkin",
+        "version": "2026.12.9"
+      },
+      "packageZipAssetId": 847748557,
+      "packageZipSha256": "64ed340c50b902718996292153c77968aa93388bbc2f581dd7266ffa3ae44f9c",
+      "repoRef": "v2026.12.9",
+      "size": 1630790,
+      "stars": 0,
+      "updated": "2026-12-07T23:01:18Z",
+      "url": "xiaolv-suite/siyuan-checkin@64ed340"
+    },
+    {
+      "created": "2025-11-24T02:47:39Z",
+      "installSize": 533928,
+      "openIssues": 3,
+      "package": {
+        "author": "notesynchelper",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "从微信同步到思源笔记，支持文字、图片、聊天记录、文章"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "笔记同步助手"
+        },
+        "frontends": [
+          "all"
+        ],
+        "icon": "icon.png",
+        "kernels": [
+          "docker"
+        ],
+        "keywords": [
+          "wechat",
+          "template",
+          "企微",
+          "模板",
+          "微信",
+          "速记",
+          "剪藏",
+          "搜集",
+          "日记",
+          "闪念",
+          "memo",
+          "备忘",
+          "公众号",
+          "小红书",
+          "得到"
+        ],
+        "minAppVersion": "3.3.0",
+        "name": "siyuan-notehelper",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md"
+        },
+        "url": "https://github.com/notesynchelper/siyuan-notehelper",
+        "version": "1.8.61"
+      },
+      "packageZipAssetId": 847675973,
+      "packageZipSha256": "33a379d3391a53ed99045b0d362067cfee2fbf596517f365eff063e243db8afd",
+      "repoRef": "v1.8.61",
+      "size": 212978,
+      "stars": 2,
+      "updated": "2026-12-07T22:37:50Z",
+      "url": "notesynchelper/siyuan-notehelper@33a379d"
+    },
+    {
+      "created": "2026-10-07T05:01:39Z",
+      "installSize": 272078,
+      "openIssues": 0,
+      "package": {
+        "author": "5kyfkr",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Browse notebooks and child documents with a document tree, preview cards, and responsive navigation.",
+          "zh_CN": "通过文档树与卡片浏览笔记本和子文档，支持正文摘要、层级导航与移动端布局。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Card Document Tree",
+          "zh_CN": "卡片文档树"
+        },
+        "frontends": [
+          "all"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "cards",
+          "document-tree",
+          "卡片",
+          "文档树"
+        ],
+        "minAppVersion": "3.8.6",
+        "name": "siyuan-plugin-card-tree",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md"
+        },
+        "url": "https://github.com/5kyfkr/siyuan-plugin-card-tree",
+        "version": "1.0.5"
+      },
+      "packageZipAssetId": 846773619,
+      "packageZipSha256": "c3d2f99a190676c411298646492a17fe74c850bbf78b8c33f12a9d36ff13233e",
+      "repoRef": "v1.0.5",
+      "size": 137019,
+      "stars": 0,
+      "updated": "2026-12-07T18:03:50Z",
+      "url": "5kyfkr/siyuan-plugin-card-tree@c3d2f99"
+    },
+    {
+      "created": "2026-02-08T18:58:44Z",
+      "installSize": 20463459,
+      "openIssues": 0,
+      "package": {
+        "author": "5kyfkr",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Manage SiYuan tasks across documents with checklist, table, timeline, Kanban, calendar and whiteboard views, an AI assistant, quick editing and focus statistics.",
+          "zh-CN": "思源笔记任务管理器：汇总多文档任务，支持AI助手/白板/时间轴/日历/看板/清单/表格视图/四象限分组/悬浮条快速编辑/自定义加权排序。支持与底栏番茄钟联动、移动端原生日程通知"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Task Horizon",
+          "zh-CN": "任务管理器"
+        },
+        "frontends": [
+          "all"
+        ],
+        "funding": {
+          "custom": [
+            "https://free.picui.cn/free/2026/02/25/699f05ad97ce4.png"
+          ]
+        },
+        "icon": "icon.png",
+        "kernels": [
+          "all"
+        ],
+        "keywords": [
+          "task",
+          "manager",
+          "filter"
+        ],
+        "minAppVersion": "3.8.4",
+        "name": "siyuan-plugin-task-horizon",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README.zh-CN.md"
+        },
+        "url": "https://github.com/5kyfkr/siyuan-plugin-task-horizon",
+        "version": "3.6.5"
+      },
+      "packageZipAssetId": 846620213,
+      "packageZipSha256": "a09e9c428c801fd43cde347b75a135fcee4bdce043ecf6b55787f74445933f84",
+      "repoRef": "v3.6.5",
+      "size": 4255094,
+      "stars": 38,
+      "updated": "2026-12-07T17:23:08Z",
+      "url": "5kyfkr/siyuan-plugin-task-horizon@a09e9c4"
+    },
+    {
+      "created": "2026-11-18T15:25:40Z",
+      "installSize": 4123593,
+      "openIssues": 0,
+      "package": {
+        "author": "mnyon",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Your Habitica companion, alongside your notes.",
+          "zh-CN": "你的 Habitica 角色，与你的笔记同行。"
+        },
+        "disabledInPublish": true,
+        "displayName": {
+          "default": "Gamify for SiYuan"
+        },
+        "frontends": [
+          "desktop",
+          "mobile",
+          "browser-desktop",
+          "browser-mobile",
+          "desktop-window"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "Habitica",
+          "TODO",
+          "gamification",
+          "productivity"
+        ],
+        "minAppVersion": "3.8.5",
+        "name": "gamify-for-siyuan",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README.zh-CN.md"
+        },
+        "url": "https://github.com/mnyon/gamifyforsiyuan",
+        "version": "0.9.0"
+      },
+      "packageZipAssetId": 846216598,
+      "packageZipSha256": "d93c8e4c4b9cbb37e6687c20ba20f3266ff66b610996e7c71c1cecf8fef863fb",
+      "repoRef": "v0.9.0",
+      "size": 4110117,
+      "stars": 1,
+      "updated": "2026-12-07T15:53:32Z",
+      "url": "mnyon/gamifyforsiyuan@d93c8e4"
+    },
+    {
+      "created": "2026-11-02T01:20:16Z",
+      "installSize": 1659313,
+      "openIssues": 0,
+      "package": {
+        "author": "ccztao",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Mankeep — relationships, dated organization history, birthdays and notes in SiYuan: one person, one document, backed by a native database.",
+          "en_US": "Mankeep Contacts — manage contacts, relationships, dated organization history, birthdays, interactions and ledgers in SiYuan: one person, one document, backed by a native database.",
+          "zh_CN": "Mankeep：在思源笔记里管理联系人、关系、组织经历、生日与备注；一人一文档，原生数据库作主干。"
+        },
+        "displayName": {
+          "default": "Mankeep人脉",
+          "en_US": "Mankeep Contacts"
+        },
+        "frontends": [
+          "desktop",
+          "mobile",
+          "browser-desktop",
+          "browser-mobile",
+          "desktop-window"
+        ],
+        "icon": "icon.png",
+        "keywords": [
+          "Mankeep",
+          "人脉",
+          "联系人",
+          "通讯录",
+          "CRM",
+          "生日",
+          "关系"
+        ],
+        "minAppVersion": "3.8.5",
+        "name": "siyuan-mankeep",
+        "preview": "preview.jpg",
+        "readme": {
+          "default": "README.md",
+          "en_US": "README.en.md"
+        },
+        "url": "https://github.com/ccztao/siyuan-mankeep",
+        "version": "0.59.5"
+      },
+      "packageZipAssetId": 846083084,
+      "packageZipSha256": "8ec3818215138be052aacf6c472d475db6ce630937177dbd567b5eec68378df2",
+      "repoRef": "0.59.5",
+      "size": 885904,
+      "stars": 3,
+      "updated": "2026-12-07T15:09:35Z",
+      "url": "ccztao/siyuan-mankeep@8ec3818"
+    },
+    {
+      "created": "2026-12-07T12:18:34Z",
+      "installSize": 190059,
+      "openIssues": 0,
+      "package": {
+        "author": "custom",
+        "backends": [
+          "all"
+        ],
+        "description": {
+          "default": "Show the document block remarks and tags in a Feishu-comments-like side panel.",
+          "zh-CN": "在页面右侧以类似飞书文档评论的方式展示/隐藏本文档的块备注与标签列表。"
+        },
+        "displayName": {
+          "default": "Document Remarks &amp; Tags",
+          "zh-CN": "备注标签侧栏"
+        },
+        "frontends": [
+          "all"
+        ],
+        "icon": "icon.png",
+        "kernels": [
+          "all"
+        ],
+        "keywords": [
+          "备注",
+          "标签",
+          "评论",
+          "侧边栏",
+          "browser",
+          "remarks",
+          "tags",
+          "comments",
+          "side panel"
+        ],
+        "minAppVersion": "3.8.5",
+        "name": "doc-remarks-tags",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README.zh-CN.md"
+        },
+        "url": "https://github.com/JeepShen/siyuan-doc-remarks-tags",
+        "version": "0.1.0"
+      },
+      "packageZipAssetId": 845231215,
+      "packageZipSha256": "3704c38ee942a9f1b117f9bf7f0cbe88d46b77a187c07a96d03535f8f0f10e9b",
+      "repoRef": "v0.1.1",
+      "size": 120042,
+      "stars": 0,
+      "updated": "2026-12-07T12:18:34Z",
+      "url": "JeepShen/siyuan-doc-remarks-tags@3704c38"
     },
     {
       "created": "2026-12-07T10:24:04Z",
@@ -113,55 +1436,6 @@
       "stars": 0,
       "updated": "2026-12-07T10:24:04Z",
       "url": "caowuli/siyuan-copy-markdown@fd4f84c"
-    },
-    {
-      "created": "2026-12-07T10:22:55Z",
-      "installSize": 348828,
-      "openIssues": 0,
-      "package": {
-        "author": "xwndo",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "A traditional 3-pane folder &amp; note navigator for SiYuan Note.",
-          "zh_CN": "书页（Folio）：为思源笔记打造的传统三分栏目录与文档浏览插件（左侧双栏停靠面板 + 原生主编辑区）。"
-        },
-        "displayName": {
-          "default": "Folio",
-          "zh_CN": "书页"
-        },
-        "frontends": [
-          "all"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "folio",
-          "书页",
-          "navigator",
-          "folder",
-          "three-pane",
-          "三分栏",
-          "目录",
-          "导航"
-        ],
-        "minAppVersion": "3.0.0",
-        "name": "folio",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "zh_CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/xwndo/folio",
-        "version": "0.3.3"
-      },
-      "packageZipAssetId": 844567758,
-      "packageZipSha256": "8db467284884376fc3e3f29a661190b506135418fe2d53ae338c45bdc3db6e1a",
-      "repoRef": "v0.3.3",
-      "size": 187015,
-      "stars": 0,
-      "updated": "2026-12-07T10:22:55Z",
-      "url": "xwndo/folio@8db4672"
     },
     {
       "created": "2026-12-01T15:39:58Z",
@@ -280,546 +1554,6 @@
       "stars": 1,
       "updated": "2026-12-07T05:36:56Z",
       "url": "ccztao/sy-task-manage@fc49710"
-    },
-    {
-      "created": "2026-09-04T04:34:58Z",
-      "installSize": 3468151,
-      "openIssues": 0,
-      "package": {
-        "author": "xiaolv-suite",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "A local-first SiYuan navigation and work-context platform with a unified switcher, desktop snippet lab, sequential snippet stack, and floating-ball actions.",
-          "zh-CN": "本地优先的思源导航与工作上下文平台，集成极速切换器、桌面片段实验室、连续切片暂存栈和全局智能悬浮球。"
-        },
-        "displayName": {
-          "default": "Lv Speed Switch",
-          "zh-CN": "小驴雷切"
-        },
-        "frontends": [
-          "desktop",
-          "browser-desktop",
-          "desktop-window",
-          "mobile",
-          "browser-mobile"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "小驴",
-          "小驴雷切",
-          "xiaolv",
-          "lv",
-          "页签切换",
-          "tab switch",
-          "标签页",
-          "快捷入口",
-          "speed switch",
-          "lv speed switch",
-          "代码片段",
-          "snippet studio",
-          "悬浮球"
-        ],
-        "minAppVersion": "3.8.4",
-        "name": "siyuan-speed-switch",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "en-US": "README.en-US.md",
-          "en_US": "README.en-US.md"
-        },
-        "settingsWindow": true,
-        "url": "https://github.com/xiaolv-suite/siyuan-speed-switch",
-        "version": "2026.12.8"
-      },
-      "packageZipAssetId": 843944616,
-      "packageZipSha256": "da70d980587af3aa9e4f40ccc428f5d0ca0e5f3b7a8738684944dd58f4e31240",
-      "repoRef": "v2026.12.8",
-      "size": 1091489,
-      "stars": 0,
-      "updated": "2026-12-07T04:55:42Z",
-      "url": "xiaolv-suite/siyuan-speed-switch@da70d98"
-    },
-    {
-      "created": "2026-10-10T01:34:23Z",
-      "installSize": 4087785,
-      "openIssues": 0,
-      "package": {
-        "author": "xiaolv-suite",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "Save and recall common content (phrases, snippets, code, links, images, assets, block structures) anchored to real SiYuan blocks — with fill-in variables, snippet nesting, AI transforms, template packs, and faithful source references.",
-          "zh-CN": "基于思源文档和块的常用内容快速调用器：常用语、模板、代码、链接、图片、附件与块结构，条目锚定真实思源块。支持插入时变量填充、片段嵌套、AI 整理/变换/语义找、模板包分享，来源可回链、失效可见。"
-        },
-        "displayName": {
-          "default": "Lv Common",
-          "zh-CN": "小驴常用"
-        },
-        "frontends": [
-          "desktop",
-          "browser-desktop",
-          "desktop-window",
-          "mobile",
-          "browser-mobile"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "lv",
-          "小驴",
-          "常用语",
-          "common phrases",
-          "snippet",
-          "snippets",
-          "模板",
-          "template",
-          "templates",
-          "片段",
-          "快速插入",
-          "quick insert",
-          "小驴常用",
-          "xiaolv",
-          "xiaolv-common",
-          "变量",
-          "variables",
-          "文本扩展",
-          "text expander",
-          "AI",
-          "提示词",
-          "prompt",
-          "剪贴板",
-          "clipboard",
-          "模板包",
-          "template pack"
-        ],
-        "minAppVersion": "3.8.4",
-        "name": "xiaolv-common",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "en-US": "README.en-US.md",
-          "en_US": "README.en-US.md"
-        },
-        "settingsWindow": true,
-        "url": "https://github.com/xiaolv-suite/xiaolv-common",
-        "version": "2026.12.8"
-      },
-      "packageZipAssetId": 843943353,
-      "packageZipSha256": "f80d343fdc822850f22dfb5a765af7a648ca1377d7b0d4f3f16f293558207c52",
-      "repoRef": "v2026.12.8",
-      "size": 1423588,
-      "stars": 0,
-      "updated": "2026-12-07T04:55:19Z",
-      "url": "xiaolv-suite/xiaolv-common@f80d343"
-    },
-    {
-      "created": "2026-10-10T14:18:12Z",
-      "installSize": 8684806,
-      "openIssues": 0,
-      "package": {
-        "author": "xiaolv-suite",
-        "backends": [
-          "windows",
-          "linux",
-          "darwin",
-          "ios",
-          "android",
-          "harmony",
-          "docker"
-        ],
-        "description": {
-          "default": "Local-first question bank and exam prep workspace in SiYuan: import &amp; manual authoring, independent active-recall practice, wrongbook remediation, timed mock exams, A4 paper printing, FSRS flashcards, and reviewable AI assistance.",
-          "zh-CN": "思源笔记本地题库与备考工作台：试题导入与录入、独立主动回忆刷题、错题靶向消灭、限时全真模考、A4 双栏印卷、FSRS 闪卡联动与可复核 AI 辅助——题目就是原生思源块。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Lv Exam",
-          "zh-CN": "小驴考试"
-        },
-        "frontends": [
-          "desktop",
-          "mobile",
-          "browser-desktop",
-          "browser-mobile",
-          "desktop-window"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "小驴",
-          "小驴考试",
-          "xiaolv",
-          "lv",
-          "exam",
-          "quiz",
-          "flashcard",
-          "spaced-repetition",
-          "wrongbook",
-          "题库",
-          "试卷",
-          "备考",
-          "刷题",
-          "背题",
-          "模考",
-          "错题本",
-          "闪卡",
-          "考试",
-          "AI"
-        ],
-        "minAppVersion": "3.8.4",
-        "name": "siyuan-exam",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "en-US": "README.en-US.md",
-          "en_US": "README.en-US.md"
-        },
-        "settingsWindow": true,
-        "url": "https://github.com/xiaolv-suite/siyuan-exam",
-        "version": "2026.12.8"
-      },
-      "packageZipAssetId": 843942107,
-      "packageZipSha256": "ad5a835206b25f98089f63974977cc20ea35a092d44b70a3bf6ab0bde3526aee",
-      "repoRef": "v2026.12.8",
-      "size": 3077109,
-      "stars": 1,
-      "updated": "2026-12-07T04:54:56Z",
-      "url": "xiaolv-suite/siyuan-exam@ad5a835"
-    },
-    {
-      "created": "2026-10-10T01:59:12Z",
-      "installSize": 5421992,
-      "openIssues": 0,
-      "package": {
-        "author": "xiaolv-suite",
-        "backends": [
-          "windows",
-          "linux",
-          "darwin",
-          "ios",
-          "android",
-          "harmony",
-          "docker"
-        ],
-        "description": {
-          "default": "A local-first, full-lifecycle flashcard learning platform for SiYuan: capture, understand, create, practice, review, apply, maintain and connect knowledge with AI and the native FSRS scheduler.",
-          "zh-CN": "思源的全域闪卡学习平台：以 AI 辅助知识捕获、理解、制卡、练习、复习、应用、维护和生态联动——正式调度由内核原生 FSRS 负责。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Lv Cards",
-          "zh-CN": "小驴闪卡"
-        },
-        "frontends": [
-          "desktop",
-          "mobile",
-          "browser-desktop",
-          "browser-mobile",
-          "desktop-window"
-        ],
-        "icon": "icon.png",
-        "kernels": [
-          "windows",
-          "linux",
-          "darwin",
-          "ios",
-          "android",
-          "harmony",
-          "docker"
-        ],
-        "keywords": [
-          "小驴",
-          "小驴闪卡",
-          "xiaolv",
-          "lv",
-          "flashcard",
-          "闪卡",
-          "FSRS",
-          "spaced repetition",
-          "间隔重复",
-          "Anki",
-          "AI",
-          "Agent",
-          "statistics",
-          "统计",
-          "记忆"
-        ],
-        "minAppVersion": "3.8.4",
-        "name": "siyuan-lv-cards",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.en.md",
-          "zh-CN": "README.md",
-          "zh_CN": "README.md"
-        },
-        "settingsWindow": true,
-        "url": "https://github.com/xiaolv-suite/siyuan-lv-cards",
-        "version": "2026.12.8"
-      },
-      "packageZipAssetId": 843940946,
-      "packageZipSha256": "213f49afd89fe619ad8bf94669a4e4af1bc19a7c03369132a68e323ed5d49c06",
-      "repoRef": "v2026.12.8",
-      "size": 1932957,
-      "stars": 0,
-      "updated": "2026-12-07T04:54:34Z",
-      "url": "xiaolv-suite/siyuan-lv-cards@213f49a"
-    },
-    {
-      "created": "2026-09-30T07:55:46Z",
-      "installSize": 5752936,
-      "openIssues": 0,
-      "package": {
-        "author": "xiaolv-suite",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "Organize SiYuan clippings and imports into a document-attribute reading library with status triage and daily resurfacing. Optional AI enrichment is manual and requires a configured provider.",
-          "zh-CN": "小驴拾遗：把思源剪藏和导入文章整理为基于文档属性的读库，支持状态分拣和每日重浮；AI 富化可选且默认手动，需要配置模型。"
-        },
-        "displayName": {
-          "default": "Lv Glean",
-          "zh-CN": "小驴拾遗"
-        },
-        "frontends": [
-          "desktop",
-          "mobile",
-          "browser-desktop",
-          "browser-mobile",
-          "desktop-window"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "小驴",
-          "小驴拾遗",
-          "xiaolv",
-          "lv",
-          "剪藏",
-          "稍后读",
-          "阅读管理",
-          "收件箱",
-          "文章库",
-          "读库",
-          "收藏管理",
-          "网页剪藏",
-          "阅读队列",
-          "重浮",
-          "web clipper",
-          "read later",
-          "reading list",
-          "inbox"
-        ],
-        "minAppVersion": "3.8.4",
-        "name": "siyuan-glean",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "en-US": "README.en-US.md",
-          "en_US": "README.en-US.md"
-        },
-        "settingsWindow": true,
-        "url": "https://github.com/xiaolv-suite/siyuan-glean",
-        "version": "2026.12.8"
-      },
-      "packageZipAssetId": 843939866,
-      "packageZipSha256": "ecd74ce1c68f497191f4e95938cc7d9ede71679a0428bccf43cf51ef51f52e5e",
-      "repoRef": "v2026.12.8",
-      "size": 1976228,
-      "stars": 0,
-      "updated": "2026-12-07T04:54:02Z",
-      "url": "xiaolv-suite/siyuan-glean@ecd74ce"
-    },
-    {
-      "created": "2026-09-30T07:59:26Z",
-      "installSize": 6061109,
-      "openIssues": 0,
-      "package": {
-        "author": "xiaolv-suite",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "Manage people and relationships in SiYuan: one person, one document, backed by a native database.",
-          "zh-CN": "在思源笔记里管理人脉与人际关系：一人一文档，数据库主干，关系图谱与生日提醒。"
-        },
-        "displayName": {
-          "default": "Lv Contacts",
-          "zh-CN": "小驴人脉"
-        },
-        "frontends": [
-          "desktop",
-          "mobile",
-          "browser-desktop",
-          "browser-mobile",
-          "desktop-window"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "小驴",
-          "小驴人脉",
-          "xiaolv",
-          "lv",
-          "人脉",
-          "联系人",
-          "人际关系",
-          "CRM",
-          "通讯录",
-          "生日提醒",
-          "关系图谱",
-          "contacts",
-          "people"
-        ],
-        "minAppVersion": "3.8.5",
-        "name": "siyuan-contacts",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "en-US": "README.en-US.md",
-          "en_US": "README.en-US.md"
-        },
-        "settingsWindow": true,
-        "url": "https://github.com/xiaolv-suite/siyuan-contacts",
-        "version": "2026.12.8"
-      },
-      "packageZipAssetId": 843937890,
-      "packageZipSha256": "e8c0ee8bbb0adad6861c34d5845bc4b75e08350e54eb3c1039acb30763703a84",
-      "repoRef": "v2026.12.8",
-      "size": 2065145,
-      "stars": 0,
-      "updated": "2026-12-07T04:53:29Z",
-      "url": "xiaolv-suite/siyuan-contacts@e8c0ee8"
-    },
-    {
-      "created": "2026-10-10T02:49:57Z",
-      "installSize": 4533296,
-      "openIssues": 1,
-      "package": {
-        "author": "xiaolv-suite",
-        "backends": [
-          "windows",
-          "linux",
-          "darwin",
-          "ios",
-          "android",
-          "harmony",
-          "docker"
-        ],
-        "description": {
-          "default": "Family &amp; life butler: members, assets, education, health, media, travel - local-first, database-powered, with a unified expiry reminder hub.",
-          "zh-CN": "家庭与生活管家：成员档案、资产管理、育儿上学、病历社保、影音书库、出行旅行。台账进数据库、效期进统一提醒中枢，一切按需开启。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Lv Home",
-          "zh-CN": "小驴管家"
-        },
-        "frontends": [
-          "desktop",
-          "mobile",
-          "browser-desktop",
-          "browser-mobile",
-          "desktop-window"
-        ],
-        "icon": "icon.png",
-        "kernels": [
-          "windows",
-          "linux",
-          "darwin",
-          "ios",
-          "android",
-          "harmony",
-          "docker"
-        ],
-        "keywords": [
-          "小驴",
-          "小驴管家",
-          "xiaolv",
-          "lv",
-          "family",
-          "家庭",
-          "管家",
-          "资产",
-          "提醒"
-        ],
-        "minAppVersion": "3.8.4",
-        "name": "siyuan-home",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "en": "README.en.md",
-          "en-US": "README.en.md",
-          "en_US": "README.en.md"
-        },
-        "settingsWindow": true,
-        "url": "https://github.com/xiaolv-suite/siyuan-home",
-        "version": "2026.12.8"
-      },
-      "packageZipAssetId": 843936815,
-      "packageZipSha256": "37807a94bb4404c7f2b5fa8758ac22b3229d868d01dc229334e58acf642ad6aa",
-      "repoRef": "v2026.12.8",
-      "size": 1653133,
-      "stars": 0,
-      "updated": "2026-12-07T04:52:58Z",
-      "url": "xiaolv-suite/siyuan-home@37807a9"
-    },
-    {
-      "created": "2026-09-16T16:58:03Z",
-      "installSize": 5056553,
-      "openIssues": 0,
-      "package": {
-        "author": "xiaolv-suite",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "A flexible habit and check-in workspace for SiYuan.",
-          "zh-CN": "支持分组、模板、统计与扩展集成的思源打卡工作台。",
-          "zh_CN": "支持分组、模板、统计与扩展集成的思源打卡工作台。"
-        },
-        "displayName": {
-          "default": "Lv Check-in",
-          "zh-CN": "小驴打卡",
-          "zh_CN": "小驴打卡"
-        },
-        "frontends": [
-          "desktop",
-          "browser-desktop",
-          "desktop-window",
-          "mobile",
-          "browser-mobile"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "小驴",
-          "小驴打卡",
-          "xiaolv",
-          "lv",
-          "打卡",
-          "习惯",
-          "目标",
-          "check-in",
-          "habit"
-        ],
-        "minAppVersion": "3.8.4",
-        "name": "siyuan-checkin",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "en-US": "README_en.md",
-          "en_US": "README_en.md"
-        },
-        "settingsWindow": true,
-        "url": "https://github.com/xiaolv-suite/siyuan-checkin",
-        "version": "2026.12.8"
-      },
-      "packageZipAssetId": 843934935,
-      "packageZipSha256": "8930d494ddf2b37cebf27012e485bf076c84cb273e7d45b3c4c905d3d4a80625",
-      "repoRef": "v2026.12.8",
-      "size": 1627298,
-      "stars": 0,
-      "updated": "2026-12-07T04:52:14Z",
-      "url": "xiaolv-suite/siyuan-checkin@8930d49"
     },
     {
       "created": "2026-10-15T09:03:00Z",
@@ -962,126 +1696,6 @@
       "stars": 0,
       "updated": "2026-12-06T19:45:35Z",
       "url": "lisontowind/sy-list-style@d649977"
-    },
-    {
-      "created": "2026-10-24T06:07:15Z",
-      "installSize": 15895613,
-      "openIssues": 1,
-      "package": {
-        "author": "LongDarkroom",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "A standalone EPUB/PDF reader for SiYuan: shelf and progress, immersive typography, highlights and offline dictionaries, bilingual reading, TTS, and an AI reading assistant that cites passages and saves answers as notes — all stored locally.",
-          "zh-CN": "思源里的独立 EPUB/PDF 阅读器：书架与进度、沉浸排版、六色高亮与离线词典、腾讯机翻双语对照、四引擎朗读，还有一个能按页/章提问、引用回跳、存成思源笔记的 AI 阅读助手。批注、进度与设置全部本地存储。"
-        },
-        "displayName": {
-          "default": "RE Reader",
-          "zh-CN": "RE 阅读器"
-        },
-        "frontends": [
-          "desktop",
-          "browser-desktop",
-          "mobile",
-          "browser-mobile"
-        ],
-        "funding": {
-          "custom": [
-            "https://afdian.com/a/3435d"
-          ]
-        },
-        "icon": "icon.png",
-        "kernels": [
-          "all"
-        ],
-        "keywords": [
-          "reader",
-          "epub",
-          "pdf",
-          "mobi",
-          "azw3",
-          "dictionary",
-          "tts",
-          "bilingual",
-          "阅读器",
-          "电子书",
-          "词典",
-          "划词",
-          "双语",
-          "朗读",
-          "批注",
-          "AI 阅读助手"
-        ],
-        "minAppVersion": "3.7.0",
-        "name": "siyuan-plugin-reader",
-        "preview": "preview.jpg",
-        "readme": {
-          "default": "README.md"
-        },
-        "url": "https://github.com/LongDarkroom/siyuan-plugin-reader",
-        "version": "0.15.5"
-      },
-      "packageZipAssetId": 841939696,
-      "packageZipSha256": "40f0c35e47328ba8fe0fdf41499fdb9a9dffcb0dada0738cb0565a3b71064d2e",
-      "repoRef": "v0.15.5",
-      "size": 10458423,
-      "stars": 3,
-      "updated": "2026-12-06T17:49:52Z",
-      "url": "LongDarkroom/siyuan-plugin-reader@40f0c35"
-    },
-    {
-      "created": "2026-02-08T18:58:44Z",
-      "installSize": 20459427,
-      "openIssues": 0,
-      "package": {
-        "author": "5kyfkr",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "Manage SiYuan tasks across documents with checklist, table, timeline, Kanban, calendar and whiteboard views, an AI assistant, quick editing and focus statistics.",
-          "zh-CN": "思源笔记任务管理器：汇总多文档任务，支持AI助手/白板/时间轴/日历/看板/清单/表格视图/四象限分组/悬浮条快速编辑/自定义加权排序。支持与底栏番茄钟联动、移动端原生日程通知"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Task Horizon",
-          "zh-CN": "任务管理器"
-        },
-        "frontends": [
-          "all"
-        ],
-        "funding": {
-          "custom": [
-            "https://free.picui.cn/free/2026/02/25/699f05ad97ce4.png"
-          ]
-        },
-        "icon": "icon.png",
-        "kernels": [
-          "all"
-        ],
-        "keywords": [
-          "task",
-          "manager",
-          "filter"
-        ],
-        "minAppVersion": "3.8.4",
-        "name": "siyuan-plugin-task-horizon",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "zh-CN": "README.zh-CN.md"
-        },
-        "url": "https://github.com/5kyfkr/siyuan-plugin-task-horizon",
-        "version": "3.6.4"
-      },
-      "packageZipAssetId": 841618718,
-      "packageZipSha256": "c92f4123e7a46fa36f0baf1c1d737259d6f4702d9315cfecae20aaa2b26f0c34",
-      "repoRef": "v3.6.4",
-      "size": 4254253,
-      "stars": 38,
-      "updated": "2026-12-06T16:13:04Z",
-      "url": "5kyfkr/siyuan-plugin-task-horizon@c92f412"
     },
     {
       "created": "2025-06-12T01:51:36Z",
@@ -1368,83 +1982,6 @@
       "stars": 0,
       "updated": "2026-12-06T11:49:27Z",
       "url": "famotime/siyuan-tag-manager@f6fff0c"
-    },
-    {
-      "created": "2025-11-26T14:43:52Z",
-      "installSize": 19905240,
-      "openIssues": 6,
-      "package": {
-        "author": "mm-o",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "专业电子书阅读器，支持 EPUB/PDF/MOBI/TXT/在线小说；PDF 支持高亮、墨迹、形状、表单、印章、签名、图片、截图、搜索、打印、导出和回链，并提供标注笔记、词典、翻译、主题与书架管理",
-          "en_US": "Professional eBook reader for EPUB/PDF/MOBI/TXT/online novels. PDFs support highlights, ink, shapes, forms, stamps, signatures, images, screenshots, search, printing, export, and backlinks, with annotation notes, dictionary, translation, themes, and bookshelf management."
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "SiReader",
-          "zh_CN": "思阅-思源 EPUB/PDF 阅读器"
-        },
-        "frontends": [
-          "all"
-        ],
-        "funding": {
-          "custom": [
-            "https://745201.xyz/pay.jpg"
-          ]
-        },
-        "icon": "icon.png",
-        "kernels": [
-          "all"
-        ],
-        "keywords": [
-          "阅读",
-          "reading",
-          "电子书",
-          "ebook",
-          "pdf",
-          "epub",
-          "mobi",
-          "txt",
-          "azw3",
-          "fb2",
-          "cbz",
-          "sireader",
-          "思阅",
-          "标注",
-          "annotation",
-          "笔记",
-          "note",
-          "书签",
-          "bookmark",
-          "词典",
-          "dictionary",
-          "书源",
-          "book source",
-          "在线小说",
-          "online novel",
-          "主题",
-          "theme"
-        ],
-        "minAppVersion": "3.6.5",
-        "name": "siyuan-sireader",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "zh_CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/mm-o/siyuan-sireader",
-        "version": "2.8.9"
-      },
-      "packageZipAssetId": 840443868,
-      "packageZipSha256": "0a07c4bc25de336ec755f403306c6430f4cf5ec767129e02864e434a89bc5bc1",
-      "repoRef": "v2.8.9",
-      "size": 7694692,
-      "stars": 35,
-      "updated": "2026-12-06T10:19:41Z",
-      "url": "mm-o/siyuan-sireader@0a07c4b"
     },
     {
       "created": "2026-12-06T08:32:47Z",
@@ -1789,102 +2326,6 @@
       "url": "mm-o/siyuan-sipage@a903bc6"
     },
     {
-      "created": "2026-01-30T09:20:55Z",
-      "installSize": 2064664,
-      "openIssues": 3,
-      "package": {
-        "author": "Szerelem0617",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "【🔓Permanently open source and free】 One-click index insertion, supports batch data management in attribute view.",
-          "zh_CN": "【🔓永久开源免费】 一键插入目录；创建数据库；批量管理数据。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Index Plugin",
-          "zh_CN": "目录插件"
-        },
-        "frontends": [
-          "all"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "index",
-          "目录"
-        ],
-        "name": "siyuan-plugins-index",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "zh_CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/Szerelem0617/siyuan-plugins-index",
-        "version": "1.11.1"
-      },
-      "packageZipAssetId": 839203708,
-      "packageZipSha256": "ef5f3be4561a93d16e8aa159388903708220ace25412921e0d6bf7c77b6ab6b9",
-      "repoRef": "v1.11.1",
-      "size": 799811,
-      "stars": 46,
-      "updated": "2026-12-06T02:49:14Z",
-      "url": "Szerelem0617/siyuan-plugins-index@ef5f3be"
-    },
-    {
-      "created": "2026-11-02T01:20:16Z",
-      "installSize": 1658158,
-      "openIssues": 0,
-      "package": {
-        "author": "ccztao",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "Mankeep — relationships, dated organization history, birthdays and notes in SiYuan: one person, one document, backed by a native database.",
-          "en_US": "Mankeep Contacts — manage contacts, relationships, dated organization history, birthdays, interactions and ledgers in SiYuan: one person, one document, backed by a native database.",
-          "zh_CN": "Mankeep：在思源笔记里管理联系人、关系、组织经历、生日与备注；一人一文档，原生数据库作主干。"
-        },
-        "displayName": {
-          "default": "Mankeep人脉",
-          "en_US": "Mankeep Contacts"
-        },
-        "frontends": [
-          "desktop",
-          "mobile",
-          "browser-desktop",
-          "browser-mobile",
-          "desktop-window"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "Mankeep",
-          "人脉",
-          "联系人",
-          "通讯录",
-          "CRM",
-          "生日",
-          "关系"
-        ],
-        "minAppVersion": "3.8.5",
-        "name": "siyuan-mankeep",
-        "preview": "preview.jpg",
-        "readme": {
-          "default": "README.md",
-          "en_US": "README.en.md"
-        },
-        "url": "https://github.com/ccztao/siyuan-mankeep",
-        "version": "0.59.4"
-      },
-      "packageZipAssetId": 839182614,
-      "packageZipSha256": "98ad99b71e5a2ed23048c526f0610302c1c0238a9b18bbf3b171f889501f058c",
-      "repoRef": "0.59.4",
-      "size": 885253,
-      "stars": 3,
-      "updated": "2026-12-06T02:39:56Z",
-      "url": "ccztao/siyuan-mankeep@98ad99b"
-    },
-    {
       "created": "2026-11-30T09:21:01Z",
       "installSize": 121681,
       "openIssues": 0,
@@ -1929,55 +2370,6 @@
       "stars": 0,
       "updated": "2026-12-05T23:53:54Z",
       "url": "assetfeed/siyuan-assetfeed@e440f6b"
-    },
-    {
-      "created": "2026-11-18T15:25:40Z",
-      "installSize": 3918281,
-      "openIssues": 0,
-      "package": {
-        "author": "mnyon",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "Your Habitica companion, alongside your notes.",
-          "zh-CN": "你的 Habitica 角色，与你的笔记同行。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Gamify for SiYuan"
-        },
-        "frontends": [
-          "desktop",
-          "mobile",
-          "browser-desktop",
-          "browser-mobile",
-          "desktop-window"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "Habitica",
-          "TODO",
-          "gamification",
-          "productivity"
-        ],
-        "minAppVersion": "3.8.5",
-        "name": "gamify-for-siyuan",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "zh-CN": "README.zh-CN.md"
-        },
-        "url": "https://github.com/mnyon/gamifyforsiyuan",
-        "version": "0.8.0"
-      },
-      "packageZipAssetId": 837469991,
-      "packageZipSha256": "a3d0a3a297027b810b9cd5a970a6dc705cc25aea93d57f13caa412a6830b868a",
-      "repoRef": "v0.8.0",
-      "size": 3904805,
-      "stars": 1,
-      "updated": "2026-12-05T17:00:45Z",
-      "url": "mnyon/gamifyforsiyuan@a3d0a3a"
     },
     {
       "created": "2026-08-20T13:29:38Z",
@@ -2408,51 +2800,6 @@
       "url": "famotime/siyuan-assets-manager@48d5fc6"
     },
     {
-      "created": "2026-10-07T05:01:39Z",
-      "installSize": 237042,
-      "openIssues": 0,
-      "package": {
-        "author": "5kyfkr",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "Browse notebooks and child documents with a document tree, preview cards, and responsive navigation.",
-          "zh_CN": "通过文档树与卡片浏览笔记本和子文档，支持正文摘要、层级导航与移动端布局。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Card Document Tree",
-          "zh_CN": "卡片文档树"
-        },
-        "frontends": [
-          "all"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "cards",
-          "document-tree",
-          "卡片",
-          "文档树"
-        ],
-        "minAppVersion": "3.8.6",
-        "name": "siyuan-plugin-card-tree",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md"
-        },
-        "url": "https://github.com/5kyfkr/siyuan-plugin-card-tree",
-        "version": "1.0.3"
-      },
-      "packageZipAssetId": 833060353,
-      "packageZipSha256": "13244929e80cb8d8200efc22e0838352cfaedebd8f7acc6bcf592ad12fa105ad",
-      "repoRef": "v1.0.3",
-      "size": 129657,
-      "stars": 0,
-      "updated": "2026-12-04T16:48:50Z",
-      "url": "5kyfkr/siyuan-plugin-card-tree@1324492"
-    },
-    {
       "created": "2026-12-04T06:50:07Z",
       "installSize": 103375,
       "openIssues": 0,
@@ -2553,63 +2900,6 @@
       "stars": 0,
       "updated": "2026-12-04T07:24:58Z",
       "url": "qhmoonlight/siyuan-agent-session-tabs@437ea46"
-    },
-    {
-      "created": "2025-11-24T02:47:39Z",
-      "installSize": 533928,
-      "openIssues": 3,
-      "package": {
-        "author": "notesynchelper",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "从微信同步到思源笔记，支持文字、图片、聊天记录、文章"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "笔记同步助手"
-        },
-        "frontends": [
-          "all"
-        ],
-        "icon": "icon.png",
-        "kernels": [
-          "docker"
-        ],
-        "keywords": [
-          "wechat",
-          "template",
-          "企微",
-          "模板",
-          "微信",
-          "速记",
-          "剪藏",
-          "搜集",
-          "日记",
-          "闪念",
-          "memo",
-          "备忘",
-          "公众号",
-          "小红书",
-          "得到"
-        ],
-        "minAppVersion": "3.3.0",
-        "name": "siyuan-notehelper",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md"
-        },
-        "url": "https://github.com/notesynchelper/siyuan-notehelper",
-        "version": "1.8.60"
-      },
-      "packageZipAssetId": 830908909,
-      "packageZipSha256": "c71895de1892dece2f71672f5859637f3bd081344c28662ece01c02d3aa2d7f9",
-      "repoRef": "v1.8.60",
-      "size": 212978,
-      "stars": 2,
-      "updated": "2026-12-04T06:57:05Z",
-      "url": "notesynchelper/siyuan-notehelper@c71895d"
     },
     {
       "created": "2026-11-29T13:20:39Z",
@@ -2717,55 +3007,6 @@
       "stars": 1,
       "updated": "2026-12-04T05:01:53Z",
       "url": "jiangeeeeee/siyuan-native-handwriting@7d6b9b1"
-    },
-    {
-      "created": "2026-12-03T09:10:04Z",
-      "installSize": 127612,
-      "openIssues": 0,
-      "package": {
-        "author": "XQH",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "Double-click a document or tab to show its subtree. Navigate with a path bar and recent focus history.",
-          "zh-CN": "双击文档或页签，只看该文档及其子文档。支持顶部路径导航、最近聚焦记录和笔记本聚焦。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "Doctree Focus Plus",
-          "zh-CN": "文档树聚焦增强"
-        },
-        "frontends": [
-          "desktop",
-          "desktop-window",
-          "browser-desktop"
-        ],
-        "icon": "icon.png",
-        "keywords": [
-          "doctree",
-          "focus",
-          "breadcrumb",
-          "文档树",
-          "聚焦"
-        ],
-        "minAppVersion": "3.8.9",
-        "name": "xqh-doctree-focus",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "zh-CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/wzj042/xqh-doctree-focus",
-        "version": "0.1.1"
-      },
-      "packageZipAssetId": 830548620,
-      "packageZipSha256": "bbf8f43f26e964124c7cb4dd376d3f9889445a8707bfa8a1c382cb333a4f2a53",
-      "repoRef": "v0.1.1",
-      "size": 80971,
-      "stars": 0,
-      "updated": "2026-12-04T05:00:34Z",
-      "url": "wzj042/xqh-doctree-focus@bbf8f43"
     },
     {
       "created": "2025-11-03T22:13:05Z",
@@ -6422,47 +6663,6 @@
       "stars": 2,
       "updated": "2026-11-26T09:49:36Z",
       "url": "taotaochen86/siyuan-xref@4564d6d"
-    },
-    {
-      "created": "2026-11-26T09:39:19Z",
-      "installSize": 1892575,
-      "openIssues": 0,
-      "package": {
-        "author": "xfzz",
-        "backends": [
-          "all"
-        ],
-        "description": {
-          "default": "以思源文档为节点的任务依赖画布。"
-        },
-        "disabledInPublish": true,
-        "displayName": {
-          "default": "TaskTree",
-          "zh-CN": "TaskTree 任务树"
-        },
-        "frontends": [
-          "desktop",
-          "browser-desktop",
-          "mobile",
-          "browser-mobile"
-        ],
-        "icon": "icon.png",
-        "minAppVersion": "3.8.11",
-        "name": "siyuan-tasktree",
-        "preview": "preview.jpg",
-        "readme": {
-          "default": "README.md"
-        },
-        "url": "https://github.com/xfzz7/siyuan-tasktree",
-        "version": "1.0.0"
-      },
-      "packageZipAssetId": 794876211,
-      "packageZipSha256": "49dd863e9549bad0f67812d148321aeca49d9211a4c2e8c92382813f0049d869",
-      "repoRef": "v1.0.0",
-      "size": 614888,
-      "stars": 0,
-      "updated": "2026-11-26T09:39:19Z",
-      "url": "xfzz7/siyuan-tasktree@49dd863"
     },
     {
       "created": "2026-08-31T12:22:57Z",

@@ -64,10 +64,38 @@ Stage 侧有一条自愈不变式：增量与定时 heal 都把「列表」与�
 - 会被自动合并的 PR：PR Check 不请求审查者（`actions/check/reviewer.go` 的 `automergeWillHandle`，要求 `AUTOMERGE_ENABLED` 为真且意图文件的 head 与 PR 一致）。automerge 每 30 分钟重试一次，直到合并、转人工或 head 变更
 - 本可自动合并、但形态被拒的 PR（如包名已被占用、要动别人的 owner）：automerge 请求 `BAZAAR_REVIEWERS` 并留一条注明原因的评论，同一 head 只提示一次。评论会如实反映通知结果：没请求到任何人（名单为空、只有作者本人、API 失败）时改说「需人工审查（未能通知到人）」而不是「已转给维护者」
 - 其余 PR：仍由 PR Check 在检查通过后请求审查者
+- 不触发 PR Check 的 PR（改 `actions/`、工作流、文档等）：由 `pr-review.yml` 请求审查者（见下）
+
+## 非包列表 PR 的审查请求
+
+`.github/workflows/pr-review.yml` 在 `pull_request_target` 的 `opened` / `ready_for_review` / `reopened` / `synchronize` 时运行 `actions/request-review`，给**不触发 PR Check** 的 PR 请求 `BAZAAR_REVIEWERS`。
+
+判定依据是「PR 是否触及 PR Check 的 `paths`」：五个列表、`deprecated.json`、`stage/**`、`config/themes-theme-js-allowlist.txt` 任一命中就让路，因为这些 PR 的审查请求由 PR Check 统一决定——否则会给「会被自动合并的 add PR」也请求审查，与抑制设计冲突。路径分类集中在 `actions/util/prpaths.go`（`IsPRCheckOwnedPath`），PR Check 的 filescope 也复用它。
+
+- 跳过：草稿、已关闭/合并、带 `ci-skip` 标签；作者与已请求者由 `util.RequestReviewers` 排除
+- **只做初始分配**：PR 上只要已有待审者（`requested_reviewers` 非空），或 timeline 出现过 `review_request_removed`，就完全不动。维护者手动增删 reviewer 后，之后的 `synchronize` 不会把名单加回去。**是否有人提交过 review 不参与判断**：提交 review 会让该用户从 `requested_reviewers` 消失，若据此跳过，维护者给出 `CHANGES_REQUESTED` 后作者推修复提交就等不到复检请求
+- 复用 `BAZAAR_REVIEWERS`（没有单独的名单）；`util.RequestReviewers` 会跳过 PR 作者与仍在等待的审查者
+- 只能在 `pull_request_target` 下做：`pull_request` 对 fork PR 是只读令牌，无法请求审查者。因此本文件**不能**加 `workflow_dispatch`（含 `pull_request_target` 的工作流上 dispatch 会被 Actions 事件策略拒绝），回填旧 PR 只能手动请求或推一次提交
+- 检出固定 `ref: main`：`pull_request_target` 下绝不执行 PR 自己的代码
 
 意图产物只在 `retention-days`（7 天）内可取，这是「检查通过后仍会被自动合并」的上限，也是 `artifactMaxAge` 的取值来源。它与 Stage 窗口必须满足「产物保留期 ≥ 窗口期」：窗口内的 add 会被暂态跳过（不评论、不转人工），若产物先于窗口过期，PR 就会既不合并不再复检（PR Check 只复检非 `ci-passed`）。作者推新提交或维护者打 `Check` 标签会重跑检查并续期。关闭 `AUTOMERGE_ENABLED` 时同理：此前已按「会合并」跳过审查请求的 PR，要么重新启用自动合并，要么人工打一次 `Check`。
 
 意图只绑 PR head SHA，而包仓库的 Release 可以在 PR 不变的情况下更换。因此只要 PR 最近一次检查是失败的（带 `ci-failed`），即使保留期内仍有旧意图也拒绝合并，等新的通过结论——否则「通过一次、后来换了个不合规的 Release」会被旧意图放行。
+
+## 自动指派 issue 维护者
+
+`.github/workflows/assign-issue.yml` 在 issue `opened` / `reopened` 时运行 `actions/assign-issue`，从仓库 Variables 的 `BAZAAR_MAINTAINERS`（未设置时回退 `BAZAAR_REVIEWERS`）按名单 assign 维护者。
+
+- 带 `stage-fail` 标签的 issue 不处理：那是 Stage 为单个包创建的 Issue，正文已 @ 包作者，再 assign 维护者只会制造重复通知
+- 已有 assignee 的 issue 不处理，不覆盖人工指派
+- 不跳过 issue 作者：维护者自己提的 issue 正是要 assign 给自己的；PR 那边「跳过作者」是因为自己审自己没意义，不适用于 issue
+- 名单里混入非仓库协作者时，整批指派失败会退回逐个添加，只跳过无效用户名
+- 单个 issue 最多 10 个 assignee（GitHub 限制），名单超出部分会被截断
+- 回填已有 issue 用手动触发（`workflow_dispatch` + `issue` 输入）：`issues` 事件不会为旧 issue 重放
+
+GitHub 的 Issue Statuses（预览）会自行维护 status：新 issue 是 `Backlog`，**指派真人时从「无 status / Backlog」提到 `Todo`**，关闭时按结束原因置 `Done` / `Not planned`。自动指派因此会让被指派的 issue 显示为 Todo；本 action 不写 status，这是 GitHub 侧的行为，不要当成 bug（也无需在代码里回避）。
+
+限制：用 `GITHUB_TOKEN` 创建 issue 不会触发 `issues` 事件（GitHub 防递归规则）。其它工作流若要用 `GITHUB_TOKEN` 创建需要指派的 issue，须在创建后直接执行同一 action（设置 `ISSUE_NUMBER` 后 `go run ./actions/assign-issue`），或改用 PAT 创建。
 
 ## 弃用集市包
 

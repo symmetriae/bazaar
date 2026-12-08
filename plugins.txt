@@ -70,6 +70,7 @@ b8l8u8e8/siyuan-plugin-lock
 b8l8u8e8/siyuan-plugin-onlyoffice-bridge
 b8l8u8e8/siyuan-plugin-share
 bestdonger/siyuan-link-click-guard
+bilenth/siyuan-plugin-vscode-search
 bilenth/syplugin-config-sync
 blacknet76/siyuan-child-gallery
 blacknet76/siyuan-link-cards
@@ -284,6 +285,7 @@ Jasaxion/siyuan-paperless
 jeasionr-ui/openlist
 jeasionr-ui/siyuan-plugin-crypt-file
 jeefeng/siyuan-plugin-image-hub
+JeepShen/siyuan-doc-remarks-tags
 JeffeyChou/siyuan-laser-pointer
 JeffeyChou/siyuan-print-pdf
 JHPZ/siyuan-plugin-chord
@@ -698,6 +700,7 @@ Zuoqiu-Yingyi/siyuan-plugin-wakatime
 Zuoqiu-Yingyi/siyuan-plugin-webview
 zx2021210538/siyuan-personal-home
 zxbdzh/siyuan-plugin-export-s3-markdown
+zxbdzh/siyuan-publish
 zxhd863943427/siyuan-color-scheme
 zxhd863943427/siyuan-plugin-block-history
 zxhd863943427/siyuan-plugin-data-query
