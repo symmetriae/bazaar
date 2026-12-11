@@ -19,6 +19,7 @@
 4698to/siyuan-plugins-custompic
 583175694/siyuan-plugin-mermaid-zoom
 5deWorld/siyuan-classic-titleimg
+5deWorld/word-forest
 5kyfkr/siyuan-plugin-card-tree
 5kyfkr/siyuan-plugin-docktomato
 5kyfkr/siyuan-plugin-task-horizon
@@ -95,7 +96,6 @@ Chen017/siyuan-plugin-misans
 chengslog/siyuan-plugin-immersive-mode
 chengslog/siyuan-things
 chengwenruo/suishi-calendar
-chenrongchaogiveme/siyuan-auto-directory
 chenrongchaogiveme/siyuan-quickadd
 chenshinshi/link-icon
 chenshinshi/sy-blt
@@ -141,6 +141,7 @@ dyzlog/SiYuan-code-block-beautify
 Eatin/click2fill
 ebAobS/mymind
 ebAobS/roaming-mode-incremental-reading
+egeguenes/siyuan-vault
 elvorn/siyuan-inpage-find
 emlog/siyuan-to-emlog
 emptylight370/siyuan-ttf-Alibaba_PuHui_Sans
@@ -296,6 +297,7 @@ jiangeeeeee/siyuan-voice-notes-lite
 jieyangzhang023/siyuan-moqi-trainer
 jieyangzhang023/siyuan-parent-child-ref
 jieyangzhang023/siyuan-plugin-task-gantt
+JQKuser/siyuan-plugin-outline-title-beautify
 JUDESTRAHM/siyuan-db-reports
 JUDESTRAHM/siyuan-doc-stats
 JUDESTRAHM/siyuan-empty-sweep
@@ -327,6 +329,7 @@ langfeld/code-line-highlighter
 leafs11/siyuan-leafs11
 leexyy/siyuan-book-switch
 leofang230316-prog/siyuan-plugin-weread-sync
+LeonhardtHUST/siyuan-typst-math
 LeonZ1998/siyuan-plugin-taskmap
 lfl-karl-el/buleks-todo
 liao-zh/siyuan-doc-navbar-light
@@ -433,6 +436,7 @@ OpaqueGlass/syplugin-hierarchyNavigate
 OpaqueGlass/syplugin-imageEditor
 Ordenfelid/agent-transfer
 Ordenfelid/file-tunnel
+Ouaaye/siyuan-auto-directory
 owlright/sy-insert-weather
 pablocpas/siyuan-karakeep
 Paiyunshou/siyuan-plugin-citedb
@@ -441,6 +445,7 @@ PearlLin2000/Specialized-Flashcard-Plugin
 peng1999/siyuan-web-archive-plugin
 pisceswb/plugin-calc
 pisceswb/plugin-toolbar-fade
+Pius-x/siyuan-todo-widget
 prometheus-maker/siyuan-notification-history
 prometheus-maker/siyuan-sticky-doc-tree
 PureMilkchun/bbdc-import-siyuan
@@ -607,6 +612,7 @@ Xfl-A/siyuan-underline-enhancement
 xfzz7/siyuan-tasktree
 xiaofangzhangxiang-hash/siyuan-plugin-liuhui
 xiaofangzhangxiang-hash/siyuan-plugin-shijian
+xiaofangzhangxiang-hash/siyuan-plugin-wenheng
 xiaolv-suite/siyuan-checkin
 xiaolv-suite/siyuan-contacts
 xiaolv-suite/siyuan-exam

@@ -1,6 +1,171 @@
 {
   "repos": [
     {
+      "created": "2024-11-19T02:16:12Z",
+      "installSize": 440133,
+      "openIssues": 3,
+      "package": {
+        "author": "Emptylight",
+        "description": {
+          "default": "Evolved from VSCode Lite, further beautifying the interface.",
+          "zh-CN": "从VSCode Lite中改造而来，进一步美化界面。",
+          "zh-TW": "從VSCode Lite中改造而來，進一步美化界面。"
+        },
+        "displayName": {
+          "default": "VSCode Lite Edit"
+        },
+        "frontends": [
+          "all"
+        ],
+        "funding": {
+          "custom": [
+            "https://blog.emptylight.cn/sponsor",
+            "https://emptylight370.github.io/sponsor"
+          ]
+        },
+        "icon": "icon.png",
+        "keywords": [
+          "VSCE",
+          "VSCE主题",
+          "VSCE theme"
+        ],
+        "minAppVersion": "3.8.12",
+        "modes": [
+          "light",
+          "dark"
+        ],
+        "name": "siyuan-vscodelite-edit",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README.zh-CN.md",
+          "zh-TW": "README.zh-CN.md"
+        },
+        "url": "https://github.com/emptylight370/siyuan-vscodelite-edit",
+        "version": "3.2.2"
+      },
+      "packageZipAssetId": 860372839,
+      "packageZipSha256": "8d019ac025a941cfc3be1d088f60dae1fc3ad86d1f6be9abe558baf2bb78e592",
+      "repoRef": "3.2.2",
+      "size": 301653,
+      "stars": 3,
+      "updated": "2026-12-10T12:50:00Z",
+      "url": "emptylight370/siyuan-vscodelite-edit@8d019ac"
+    },
+    {
+      "created": "2026-05-05T14:20:27Z",
+      "installSize": 1451352,
+      "openIssues": 2,
+      "package": {
+        "author": "QYL",
+        "description": {
+          "default": "An Apple-inspired, meticulously crafted, production-grade theme",
+          "zh-CN": "以 Apple 设计语言为灵感，精心打磨的毕业级主题",
+          "zh-TW": "以 Apple 設計語言為靈感，精心打磨的畢業級主題"
+        },
+        "displayName": {
+          "default": "Neo"
+        },
+        "frontends": [
+          "all"
+        ],
+        "funding": {
+          "custom": [
+            "https://icnmjy02sv9g.feishu.cn/wiki/FekNwrtB7ia1WckYelRckwzZnig?from=from_copylink"
+          ]
+        },
+        "icon": "icon.png",
+        "keywords": [
+          "Apple",
+          "macOS",
+          "Cupertino"
+        ],
+        "minAppVersion": "3.9.0",
+        "modes": [
+          "light",
+          "dark"
+        ],
+        "name": "Neo",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README.zh-CN.md",
+          "zh-TW": "README.zh-TW.md"
+        },
+        "url": "https://github.com/QYLexpired/Neo",
+        "version": "1.8.8"
+      },
+      "packageZipAssetId": 858607035,
+      "packageZipSha256": "7150c89f1294795b90a587e4db70a50c303fa7590f59014e638da1db5f123457",
+      "repoRef": "v1.8.8",
+      "size": 198059,
+      "stars": 41,
+      "updated": "2026-12-10T04:12:09Z",
+      "url": "QYLexpired/Neo@7150c89"
+    },
+    {
+      "created": "2025-02-13T02:51:19Z",
+      "installSize": 306602,
+      "openIssues": 0,
+      "package": {
+        "author": "Jeffrey Chen",
+        "description": {
+          "default": "Whisper the words of time gently, and let the soul encounter the splendid dream of blooming flowers in tranquility.",
+          "ja": "時の囁きを優しく紡ぎ、静けさの中で心が咲き誇る花の夢と出会う。",
+          "zh-CN": "浅吟时光的絮语，让心灵于静谧中邂逅繁花盛绽的绮梦。",
+          "zh-TW": "淺吟時光的絮語，讓心靈於靜謐中邂逅繁花盛綻的綺夢。"
+        },
+        "displayName": {
+          "default": "Whisper",
+          "ja": "囁き",
+          "zh-CN": "浅吟",
+          "zh-TW": "淺吟"
+        },
+        "frontends": [
+          "all"
+        ],
+        "funding": {
+          "links": [
+            {
+              "label": "个人网站",
+              "url": "https://mytemos.com/"
+            },
+            {
+              "label": "爱发电",
+              "url": "https://afdian.com/a/JeffreyChen"
+            }
+          ]
+        },
+        "icon": "icon.png",
+        "keywords": [
+          "浅吟主题",
+          "whisper theme"
+        ],
+        "minAppVersion": "3.8.10-beta.4",
+        "modes": [
+          "light",
+          "dark"
+        ],
+        "name": "Whisper",
+        "preview": "preview.png",
+        "readme": {
+          "default": "README.md",
+          "ja": "README.ja.md",
+          "zh-CN": "README.zh-CN.md",
+          "zh-TW": "README.zh-TW.md"
+        },
+        "url": "https://github.com/TCOTC/Whisper",
+        "version": "3.0.12"
+      },
+      "packageZipAssetId": 850735619,
+      "packageZipSha256": "6a1a88e471d8737c6ec87170942e0364544841809909ebe7b2c7d4c74fbb848d",
+      "repoRef": "v3.0.12",
+      "size": 230616,
+      "stars": 15,
+      "updated": "2026-12-08T14:08:20Z",
+      "url": "TCOTC/Whisper@6a1a88e"
+    },
+    {
       "created": "2026-11-03T02:54:42Z",
       "installSize": 929050,
       "openIssues": 0,
@@ -190,171 +355,6 @@
       "stars": 18,
       "updated": "2026-11-28T05:11:56Z",
       "url": "LaneDu/Knowledge-Brain@e7c1dec"
-    },
-    {
-      "created": "2024-11-19T02:16:12Z",
-      "installSize": 438679,
-      "openIssues": 4,
-      "package": {
-        "author": "Emptylight",
-        "description": {
-          "default": "Evolved from VSCode Lite, further beautifying the interface.",
-          "zh-CN": "从VSCode Lite中改造而来，进一步美化界面。",
-          "zh-TW": "從VSCode Lite中改造而來，進一步美化界面。"
-        },
-        "displayName": {
-          "default": "VSCode Lite Edit"
-        },
-        "frontends": [
-          "all"
-        ],
-        "funding": {
-          "custom": [
-            "https://blog.emptylight.cn/sponsor",
-            "https://emptylight370.github.io/sponsor"
-          ]
-        },
-        "icon": "icon.png",
-        "keywords": [
-          "VSCE",
-          "VSCE主题",
-          "VSCE theme"
-        ],
-        "minAppVersion": "3.8.12",
-        "modes": [
-          "light",
-          "dark"
-        ],
-        "name": "siyuan-vscodelite-edit",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "zh-CN": "README.zh-CN.md",
-          "zh-TW": "README.zh-CN.md"
-        },
-        "url": "https://github.com/emptylight370/siyuan-vscodelite-edit",
-        "version": "3.2.1"
-      },
-      "packageZipAssetId": 785985770,
-      "packageZipSha256": "67f916c80c3478769c069819d2fcc14b28013ec1eef903c9ecf9dd39372cfcf3",
-      "repoRef": "3.2.1",
-      "size": 301588,
-      "stars": 3,
-      "updated": "2026-11-24T06:26:23Z",
-      "url": "emptylight370/siyuan-vscodelite-edit@67f916c"
-    },
-    {
-      "created": "2025-02-13T02:51:19Z",
-      "installSize": 306579,
-      "openIssues": 0,
-      "package": {
-        "author": "Jeffrey Chen",
-        "description": {
-          "default": "Whisper the words of time gently, and let the soul encounter the splendid dream of blooming flowers in tranquility.",
-          "ja": "時の囁きを優しく紡ぎ、静けさの中で心が咲き誇る花の夢と出会う。",
-          "zh-CN": "浅吟时光的絮语，让心灵于静谧中邂逅繁花盛绽的绮梦。",
-          "zh-TW": "淺吟時光的絮語，讓心靈於靜謐中邂逅繁花盛綻的綺夢。"
-        },
-        "displayName": {
-          "default": "Whisper",
-          "ja": "囁き",
-          "zh-CN": "浅吟",
-          "zh-TW": "淺吟"
-        },
-        "frontends": [
-          "all"
-        ],
-        "funding": {
-          "links": [
-            {
-              "label": "个人网站",
-              "url": "https://mytemos.com/"
-            },
-            {
-              "label": "爱发电",
-              "url": "https://afdian.com/a/JeffreyChen"
-            }
-          ]
-        },
-        "icon": "icon.png",
-        "keywords": [
-          "浅吟主题",
-          "whisper theme"
-        ],
-        "minAppVersion": "3.8.10-beta.4",
-        "modes": [
-          "light",
-          "dark"
-        ],
-        "name": "Whisper",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "ja": "README.ja.md",
-          "zh-CN": "README.zh-CN.md",
-          "zh-TW": "README.zh-TW.md"
-        },
-        "url": "https://github.com/TCOTC/Whisper",
-        "version": "3.0.11"
-      },
-      "packageZipAssetId": 775100176,
-      "packageZipSha256": "9db6dfac50035827c0f63057348000a7696625cd191203aeff9e4951d8d70462",
-      "repoRef": "v3.0.11",
-      "size": 230612,
-      "stars": 15,
-      "updated": "2026-11-21T09:45:51Z",
-      "url": "TCOTC/Whisper@9db6dfa"
-    },
-    {
-      "created": "2026-05-05T14:20:27Z",
-      "installSize": 1381942,
-      "openIssues": 1,
-      "package": {
-        "author": "QYL",
-        "description": {
-          "default": "An Apple-inspired, meticulously crafted, production-grade theme",
-          "zh-CN": "以 Apple 设计语言为灵感，精心打磨的毕业级主题",
-          "zh-TW": "以 Apple 設計語言為靈感，精心打磨的畢業級主題"
-        },
-        "displayName": {
-          "default": "Neo"
-        },
-        "frontends": [
-          "all"
-        ],
-        "funding": {
-          "custom": [
-            "https://icnmjy02sv9g.feishu.cn/wiki/FekNwrtB7ia1WckYelRckwzZnig?from=from_copylink"
-          ]
-        },
-        "icon": "icon.png",
-        "keywords": [
-          "Apple",
-          "macOS",
-          "Cupertino"
-        ],
-        "minAppVersion": "3.8.11",
-        "modes": [
-          "light",
-          "dark"
-        ],
-        "name": "Neo",
-        "preview": "preview.png",
-        "readme": {
-          "default": "README.md",
-          "zh-CN": "README.zh-CN.md",
-          "zh-TW": "README.zh-TW.md"
-        },
-        "url": "https://github.com/QYLexpired/Neo",
-        "version": "1.8.6"
-      },
-      "packageZipAssetId": 772293866,
-      "packageZipSha256": "9b1fb81782677e69a9ce6109aab08a21dddb3f624e8e0c43804ba19b675bd203",
-      "repoRef": "v1.8.6",
-      "size": 192290,
-      "stars": 40,
-      "updated": "2026-11-20T15:20:43Z",
-      "url": "QYLexpired/Neo@9b1fb81"
     },
     {
       "created": "2021-12-25T02:04:11Z",
