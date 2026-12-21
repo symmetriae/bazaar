@@ -46,6 +46,7 @@ Achuan-2/siyuan-plugin-task-note-management
 Achuan-2/siyuan-plugin-text-process
 acornyio/siyuan-note-sync
 AdachiQ/siyuan-netdisk
+AdachiQ/sy-wiznote-importer
 airium/siyuan-floating-heading-number
 AirParty/siyuan-plugin-bubble
 AirParty/siyuan-plugin-fold-button
@@ -70,6 +71,7 @@ b8l8u8e8/siyuan-plugin-font-manager
 b8l8u8e8/siyuan-plugin-lock
 b8l8u8e8/siyuan-plugin-onlyoffice-bridge
 b8l8u8e8/siyuan-plugin-share
+BekDee/siyuan-work-timeline
 bestdonger/siyuan-link-click-guard
 bilenth/siyuan-plugin-vscode-search
 bilenth/syplugin-config-sync
@@ -91,12 +93,12 @@ ccztao/siyuan-mankeep
 ccztao/sy-homepage
 ccztao/sy-task-manage
 Ceysen/siyuan-git-sync
+chang3m4n/siyuan-ai-redaction
 changqingdata/siyuan-plugin-mindmap
 Chen017/siyuan-plugin-misans
 chengslog/siyuan-plugin-immersive-mode
 chengslog/siyuan-things
 chengwenruo/suishi-calendar
-chenrongchaogiveme/siyuan-quickadd
 chenshinshi/link-icon
 chenshinshi/sy-blt
 chenshinshi/sy-bq-nightark
@@ -132,6 +134,7 @@ Desearch-ai/desearch-siyuan-plugin
 DilyarEziz/siyuan-plugin-asset-management
 Disdjj/siyuan-plugin-d2
 DJYDN/siyuan-pdf-zotero
+DNXB-GO/siyuan-ascii-sharks
 double3-org/siyuan-pledger
 duanxianpi/siyuan-plugin-nbviewer
 dudull852/mist-enhancer
@@ -183,6 +186,7 @@ Fly1018/siyuan-click-counter
 Fly1018/siyuan-doc-toc
 Fly1018/siyuan-link-explorer
 Fly1018/siyuan-live-date
+Fly1018/siyuan-tree-beautifier
 Fly1018/zcode-note
 Forgo7ten/siyuan-plugin-omnikit
 FountainChan/siyuan-hexo-send
@@ -257,8 +261,6 @@ haoge321/siyuan-plugin-weather
 hausen1012/siyuan-plugin-pic-bed-manager
 heineiy/siyuan-mermaid-wysiwyg-editor
 HibernalGlow/siyuan-damophus
-hogmoff/siyuan-plugin-ocr-api
-hogmoff/siyuan-plugin-templater
 hong602/com.sunazure.backtotop
 houm01/stillmark-workbench
 HowcanoeWang/siyuan-genshin-launcher
@@ -276,6 +278,8 @@ idea-zone/mini-favorites
 IIiiLlliI/siyuan-memorize-words
 imcnchl/siyuan-plugin-more-cover
 InEase/siyuan-attributes-panel
+iPanTeng/siyuan-two-navigator
+iPanTeng/siyuan-twosak
 itayvak/siyuan-database-list-view
 itayvak/siyuan-pagertl
 itdh/siyuan-plugin-key-buddy
@@ -288,15 +292,19 @@ jeasionr-ui/siyuan-plugin-crypt-file
 jeefeng/siyuan-plugin-image-hub
 JeepShen/siyuan-doc-remarks-tags
 JeffeyChou/siyuan-laser-pointer
+JeffeyChou/siyuan-link-share
 JeffeyChou/siyuan-print-pdf
 JHPZ/siyuan-plugin-chord
 jiangeeeeee/siyuan-image-label
 jiangeeeeee/siyuan-native-handwriting
+jiangeeeeee/siyuan-native-workspace
 jiangeeeeee/siyuan-voice-notes
 jiangeeeeee/siyuan-voice-notes-lite
 jieyangzhang023/siyuan-moqi-trainer
 jieyangzhang023/siyuan-parent-child-ref
 jieyangzhang023/siyuan-plugin-task-gantt
+jinghua1126/siyuan-nine-grid
+JQKuser/siyuan-batch-heading-adjust
 JQKuser/siyuan-plugin-outline-title-beautify
 JUDESTRAHM/siyuan-db-reports
 JUDESTRAHM/siyuan-doc-stats
@@ -336,11 +344,6 @@ liao-zh/siyuan-doc-navbar-light
 liao-zh/siyuan-inbox-transfer
 lililqth/siyuan-plugin-merge-blocks
 LinuaBio/GeogebraE
-lisontowind/siyuan-footnote-jumper
-lisontowind/siyuan-quick-notes
-lisontowind/sy-annotation
-lisontowind/sy-imgcompression
-lisontowind/sy-list-style
 Lizhen0628/siyuan-ai
 Lizhen0628/siyuan-ai-agent
 Lizhen0628/siyuan-plugin-pichost
@@ -437,6 +440,7 @@ OpaqueGlass/syplugin-imageEditor
 Ordenfelid/agent-transfer
 Ordenfelid/file-tunnel
 Ouaaye/siyuan-auto-directory
+Ouaaye/siyuan-quickadd
 owlright/sy-insert-weather
 pablocpas/siyuan-karakeep
 Paiyunshou/siyuan-plugin-citedb
@@ -453,6 +457,7 @@ q924620169-cell/yzc-Siyuan-reading
 qhmoonlight/siyuan-agent-session-tabs
 QMike0/siyuan-plugin-callout-enhance
 QMike0/siyuan-plugin-page-search
+qordjr2037-ctrl/siyuan-recall-vault-daily-review
 qydxyx/siyuan-plugin-unsplash-cover
 QYLexpired/Asri-enhance
 QYLexpired/Neo-Plus
@@ -573,6 +578,7 @@ verygoodwu/siyuan-cloud-document-suite
 verygoodwu/siyuan-plugin-asset-steward
 vilifetime/siyuan-plugin-caldav-sync
 walkongrass/daily-todo-kanban
+walkongrass/ddd-drawio
 wangxufeng/siyuan-translator
 wave789/siyuan-general-outline
 wave789/siyuan-minimap
@@ -625,6 +631,11 @@ Xiaozhu1619/siyuan-bitiful-s4-quota
 Xiaozhu1619/siyuan-plugins-foresthomepage
 xingany/siyuan-plugin-privacy-tree
 xingqingwen/siyuan-plugin-zettel
+XinJZhou/siyuan-footnote-jumper
+XinJZhou/siyuan-quick-notes
+XinJZhou/sy-annotation
+XinJZhou/sy-imgcompression
+XinJZhou/sy-list-style
 XinoAssassin/siyuan-plugin-ghostwriter
 xstarling/sy-git-sync-plugin
 xueweizhong/siyuan-plugin-kanban-archiver

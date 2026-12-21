@@ -7,12 +7,13 @@ BryceAndJuly/Whiteboard
 choyy/Timeline-SY
 dicarne/sy-secret-block
 emptylight370/luck
+faasss/quote-follow-up
 Forgo7ten/siyuan-widget-gist
 Frankgbg/OneSentence
+frostime/siyuan-md-reference
 golddogfish/siyuan-gantt
 hamsterbase/siyuan-hamsterbase
 hito0512/DynamicTodo
-hogmoff/siyuan-widget-chart
 hqweay/widget-inline-extractor
 Husense6/siyuan-gantt-widget
 IAliceBobI/sy-httpget-widget
