@@ -14,7 +14,7 @@ name: Automerge
 # 触发：
 #   - workflow_run：PR Check 完成后立即处理
 #   - schedule：每 30 分钟兜底（推送被拒、事件丢失、上一轮达到合并上限）
-#   - workflow_dispatch：手动触发；勾选 dry_run 只输出判定日志，不写入 main
+#   - workflow_dispatch：main 上的 Stage 成功后显式唤醒，或手动触发；dry_run 只输出判定日志
 #
 # 每次运行都扫描最近的 artifact，而不是只读触发它的那一次 PR Check：
 # automerge 自身用 concurrency 串行化，一批 PR 同时检查完时只有最后一个排队者会执行，
@@ -50,10 +50,8 @@ permissions:
 
 jobs:
   automerge:
-    # 定时与手动触发也跑。workflow_run 不按结论文过：自动合并的依据只有意图产物与实时状态
-    # （见文件头判定依据），没有产物的运行会在程序里自然跳过。PR Check 的收尾任务
-    # （如移除 Check 标签）失败会把整个 run 标成 failure，但 check / publish 已成功、意图已上传；
-    # 此时若看结论就会把符合形态的 PR 拖到下一轮定时。
+    # PR Check 放行 success 和 failure：收尾失败时仍可能已上传有效意图。
+    # 不论触发来源，实际合并仍只依据意图产物与实时状态（见文件头）。
     # 仓库变量 AUTOMERGE_ENABLED 未设为 true 时，程序会直接退出，可作全局刹车。
     if: |
       github.repository == 'siyuan-note/bazaar' &&
@@ -73,10 +71,18 @@ jobs:
           fetch-depth: 0
           filter: blob:limit=65536
 
-      - name: Setup Golang
-        uses: ./.github/actions/setup-go
+      - name: Check for pending PRs
+        id: candidates
+        uses: ./.github/actions/merge-candidates
+
+      - name: Prepare Bazaar tools
+        if: steps.candidates.outputs.any == 'true'
+        uses: ./.github/actions/bazaar-tools
+        with:
+          commands: automerge
 
       - name: Run automerge
+        if: steps.candidates.outputs.any == 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BAZAAR_ROOT_PATH: .
@@ -91,5 +97,5 @@ jobs:
           fi
           stop_token="$(cat /proc/sys/kernel/random/uuid)"
           echo "::stop-commands::$stop_token"
-          GOWORK=off go run ./actions/automerge "${args[@]}"
+          "$RUNNER_TEMP/bazaar-tools/automerge" "${args[@]}"
           echo "::$stop_token::"

@@ -59,6 +59,7 @@ alvisliu818/siyuan-plugin-browser
 alvisliu818/siyuan-virtual-tree
 anarion80/siyuan-bullet-threading
 anarion80/siyuan-oembed
+Anonym0usPlayer/siyuan-doc-properties
 appdev/siyuan-ai-mcp-bridge
 asdfcyt/sy-quickswitch-release
 Asianfleet/siyuan-plugin-aether
@@ -72,11 +73,13 @@ b8l8u8e8/siyuan-plugin-lock
 b8l8u8e8/siyuan-plugin-onlyoffice-bridge
 b8l8u8e8/siyuan-plugin-share
 BekDee/siyuan-work-timeline
+Berry-147/siyuan_plugin
 bestdonger/siyuan-link-click-guard
 bilenth/siyuan-plugin-vscode-search
 bilenth/syplugin-config-sync
 blacknet76/siyuan-child-gallery
 blacknet76/siyuan-link-cards
+bluestar2048/siyuan-doc-created-at
 bnoij/siyuan-plugin-zotero-notes
 BorisZhangYYY/noosphere-siyuan
 BryceWG/siyuan-upload-pages
@@ -87,6 +90,7 @@ byname4321/siyuan-plugin-note-to-website
 bytemain/siyuan-plugin-settings-sync
 c00llin/siyuan-daily-nav
 c00llin/siyuan-todoist-sync
+ca1773130n/hypepaper-siyuan
 caowuli/siyuan-copy-markdown
 CChartreux/SiYuan-Smiles
 ccztao/siyuan-mankeep
@@ -105,6 +109,9 @@ chenshinshi/sy-bq-nightark
 chenxuan520/plugin-block-reminder
 chenxuan520/siyuan-plugin-voice2text
 CherryGS/sy-another-graph
+CherryGS/sy-asset-hub
+CherryGS/sy-memo-flow
+CherryGS/sy-tickt-toolkits
 chimyves/siyuan-private-duck
 chings-yan/siyuan-ai-work
 choyy/simple-search
@@ -113,14 +120,18 @@ clock-05/siyuan-drag-import
 clock-05/siyuan-latex-paste
 clouder0/siyuan-typst-plugin
 Cloudquill-Z/siyuan-dida
+clovv-tinypanda/siyuan-plugin-document-explorer
 Clymer-git/siyuan-plugin-annotate
 Clymer-git/siyuan-plugin-BlockBar
 Clymer-git/siyuan-plugin-math-keyboard
 CongSec/MeiDay
+cookie8023/siyuan-left-fold-button
 Coshining/Siyuan-more-code-block-info
+CSMsamuel/siyuan-antigravity
 cyIyd/simofat
 cyprien63/siyuan-plugin
 d16ug-a1l/siyuan-note-to-drawio
+dalaoliu777/siyuan-encrypted-record
 dale0525/siyuan-auto-seq-number
 Dammyxy/siyuan-plugin-siyuanmemo
 DD3Boh/better-block-styling
@@ -128,6 +139,7 @@ DD3Boh/better-sync-siyuan
 DD3Boh/custom-sidebar-siyuan
 DD3Boh/url-bookmark-notes
 DeanWanghewei/siyuan-plugin-send2kindle
+def-peter/siyuan-plugin-vega
 Demisse233/LimitRSS
 DepartingAgain/siyuan-newledge
 Desearch-ai/desearch-siyuan-plugin
@@ -149,6 +161,16 @@ elvorn/siyuan-inpage-find
 emlog/siyuan-to-emlog
 emptylight370/siyuan-ttf-Alibaba_PuHui_Sans
 emptylight370/siyuan-ttf-Noto_Sans
+enhay/siyuan-meeting
+enneaa/abstract-tree
+enneaa/fomo
+enneaa/mobile-breadcrumb-bar
+enneaa/mobile-more-sidebar
+enneaa/rss-reader
+enneaa/siyuan-ai-translate
+enneaa/siyuan-plugin-block-share
+enneaa/siyuan-plugin-koreader-sync
+enneaa/siyuan-plugin-merge-split
 eonewg/siyuan-latex-suite
 etchnight/siyuan-plugin-block-converter
 etchnight/siyuan-plugin-diff
@@ -162,6 +184,7 @@ famotime/siyuan-backlink-manager
 famotime/siyuan-canvas
 famotime/siyuan-doc-assist
 famotime/siyuan-image-quickedit
+famotime/siyuan-instance-transport
 famotime/siyuan-live-slides
 famotime/siyuan-network-lens
 famotime/siyuan-postman
@@ -176,6 +199,7 @@ famotime/siyuan-tag-manager
 famotime/siyuan-task-list
 famotime/siyuan-time-spent
 fangmu2/fangmu-pdf-siyuan
+Farid18baku/siyuan-plugin-supabird
 fengle992/siyuan-zotflow
 FEUAZUR/notion-importer
 FlorianZierer/speech2text-transcription-plugin-siyuan
@@ -188,7 +212,10 @@ Fly1018/siyuan-link-explorer
 Fly1018/siyuan-live-date
 Fly1018/siyuan-tree-beautifier
 Fly1018/zcode-note
+flytliu/siyuan-journal-calendar
 Forgo7ten/siyuan-plugin-omnikit
+founden-bot/slashtype-siyuan
+founden-bot/yap-siyuan
 FountainChan/siyuan-hexo-send
 frostime/siyuan-center-width
 frostime/siyuan-dailynote-today
@@ -303,6 +330,7 @@ jiangeeeeee/siyuan-voice-notes-lite
 jieyangzhang023/siyuan-moqi-trainer
 jieyangzhang023/siyuan-parent-child-ref
 jieyangzhang023/siyuan-plugin-task-gantt
+jinghua1126/siyuan-blinko
 jinghua1126/siyuan-nine-grid
 JQKuser/siyuan-batch-heading-adjust
 JQKuser/siyuan-plugin-outline-title-beautify
@@ -400,6 +428,7 @@ Misuzu2027/syplugin-image-pin-preview
 Misuzu2027/syplugin-misuzu-custom
 Misuzu2027/syplugin-outlink-search
 Misuzu2027/syplugin-peek-sticky-notes
+mixyoung/siyuan-linker
 mixyoung/siyuanmaster
 mm-o/siyuan-cloud
 mm-o/siyuan-media-player
@@ -424,11 +453,13 @@ muhanstudio/siyuan-sync-quicker
 MultiHugo/siyuan-plugin-extended-comments
 muweisan/siyuan-plugin-cursor-focus
 mwolfinspace/siyuan-dictionary
+MXDMM/drawio-gallery-edit
 nachr-x/siyuan-safepin
 nealgavin/siyuan-plugin-tts-all
 neariot/siyuan-native-outline-mindmap
 notesynchelper/siyuan-notehelper
 nsfoxer/siyuan-folder-tree
+ochuxx/Formula2TikZGraph
 onemonet/siyuan-dodo
 onemorework/SiyuanWechatSync
 OpaqueGlass/syplugin-anMCPServer
@@ -455,6 +486,7 @@ prometheus-maker/siyuan-sticky-doc-tree
 PureMilkchun/bbdc-import-siyuan
 q924620169-cell/yzc-Siyuan-reading
 qhmoonlight/siyuan-agent-session-tabs
+qislirus/siyuan-tomato
 QMike0/siyuan-plugin-callout-enhance
 QMike0/siyuan-plugin-page-search
 qordjr2037-ctrl/siyuan-recall-vault-daily-review
@@ -473,6 +505,7 @@ Run-os/sy-flashcard-toolbox-plugin
 rushplayer/siyuan-easy-search
 rushplayer/siyuan-subnote-index
 ryzencool/dinox-siyuan-sync
+SBHZDYSY/siyuan-KeyAtlas
 SBHZDYSY/siyuan-mp4-wallpaper
 shady2k/siyuan-inbox-telegram-plugin
 shangwuqinu/siyuan-block-meta-info
@@ -561,8 +594,14 @@ TheAjaykrishnanR/siyuan-circuitjs
 TheAjaykrishnanR/siyuan-desmos-graphing
 tianxia704/siyuan-plugin-drawer
 tianxia704/siyuan-plugin-left-shortcuts
+TIYU54/swc-gallery
+TIYU54/swc-homepage
+TIYU54/swc-icon-unify
+TIYU54/swc-reader
+TommyMerlin/siyuan-plugin-wxlink
 TransMux/document-styler
 TransMux/siyuan-optimizer
+UCPr251/ledger-invoice
 UminoTou/siyuan-plugin-paste-image-ratio
 unmime/siyuan-copy-mark
 unmime/siyuan-plugin-appstore-icon
@@ -610,6 +649,7 @@ wmy2981/ref-crumbs-siyuan
 wmy2981/s3-usage-siyuan
 wmy2981/some-settings-siyuan
 Work-1970/siyuan-plugin-reminder
+wquanoo/siyuan-review
 wu1233456/quick-notes
 wu1233456/siyuan-plugin-sidebar-widget
 WyattYuan/siyuan-codex-ask
@@ -650,6 +690,7 @@ yangtaihong59/siyuan-plugins-ai-cli-bridge
 yangtaihong59/siyuan-plugins-mcp-sisyphus
 yanxuwei666/siyuan-export
 YanyingWei1997/siyuan-plugin-ying-kami-markdown
+YanyingWei1997/siyuan-theme
 yifengjob/siyuan-plugin-concat-subdocs
 Yimien/plugin-memos-sync-helper
 Yisen-Yang/hongdou-for-siyuan
@@ -670,6 +711,7 @@ ZeroHawkeye/siyuan-share
 zfb517/siyuan-plugin-literal-text
 zfb517/siyuan-token-stats
 zgp2686/siyuan-db-number-format
+zgp2686/wp-homepage
 zhangzhishi1/picture-video-manager
 zhangzhishi1/siyuan-money-manager
 zhangzhishi1/siyuan-plugin-book-manager
